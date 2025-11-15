@@ -1,0 +1,39 @@
+uuid: 002398b1-c59b-48e4-8f1b-b5f9fd64fa00
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.aerolineas.body
+    - field.field.node.aerolineas.field_link_aerolinea
+    - field.field.node.aerolineas.field_logo_aerolinea
+    - field.field.node.aerolineas.field_paises
+    - node.type.aerolineas
+  module:
+    - image
+    - user
+id: node.aerolineas.default
+targetEntityType: node
+bundle: aerolineas
+mode: default
+content:
+  field_logo_aerolinea:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  body: true
+  field_link_aerolinea: true
+  field_paises: true
+  langcode: true

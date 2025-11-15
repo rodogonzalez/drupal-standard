@@ -1,0 +1,38 @@
+uuid: f3c1c0c3-7ec1-4d88-9e6f-a33fca3fbba1
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.home_hero
+    - field.storage.block_content.field_background
+  module:
+    - image
+id: block_content.home_hero.field_background
+field_name: field_background
+entity_type: block_content
+bundle: home_hero
+label: Background
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'png gif jpg jpeg'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: false
+  alt_field_required: false
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

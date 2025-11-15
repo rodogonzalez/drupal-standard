@@ -1,0 +1,30 @@
+uuid: a78881f6-26aa-4932-8b32-4dd4660976bf
+langcode: es
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:5907ad66-ad4d-4224-aefa-15d4c7beb929'
+  module:
+    - block_content
+    - system
+  theme:
+    - claro
+id: frontpage
+theme: claro
+region: content
+weight: -7
+provider: null
+plugin: 'block_content:5907ad66-ad4d-4224-aefa-15d4c7beb929'
+settings:
+  id: 'block_content:5907ad66-ad4d-4224-aefa-15d4c7beb929'
+  label: FrontPage
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

@@ -1,0 +1,17 @@
+uuid: c74633d5-9b9f-4a43-8db3-474a7805b5d6
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Aerolineas
+type: aerolineas
+description: ''
+help: ''
+new_revision: false
+preview_mode: 0
+display_submitted: false

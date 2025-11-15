@@ -1,0 +1,14 @@
+uuid: f4124230-0dcf-48be-af56-e2bf187b403c
+langcode: es
+status: true
+dependencies:
+  config:
+    - user.role.tester
+  module:
+    - user
+id: user_add_role_action.tester
+label: 'Añade el rol tester al(los) usuario(s) seleccionado(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: tester

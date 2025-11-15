@@ -1,0 +1,30 @@
+uuid: 8282c285-4d2e-4159-bc11-5decafd0cbbe
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:hero_landing:a7cc0b81-b65e-4963-aef8-6333cf1e893b'
+  module:
+    - block_content
+    - system
+  theme:
+    - vuelaok
+id: vuelaok_guatemalahero
+theme: vuelaok
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:a7cc0b81-b65e-4963-aef8-6333cf1e893b'
+settings:
+  id: 'block_content:a7cc0b81-b65e-4963-aef8-6333cf1e893b'
+  label: 'Guatemala : Hero'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /guatemala

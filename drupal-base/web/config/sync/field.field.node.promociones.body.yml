@@ -1,0 +1,23 @@
+uuid: a3784c61-e0e7-4cf5-ac73-d1e447c73842
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.promociones
+  module:
+    - text
+id: node.promociones.body
+field_name: body
+entity_type: node
+bundle: promociones
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

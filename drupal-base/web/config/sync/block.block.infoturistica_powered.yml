@@ -1,0 +1,22 @@
+uuid: 8e6afc7f-1fce-4585-85f5-2662da914eb3
+langcode: es
+status: false
+dependencies:
+  module:
+    - system
+  theme:
+    - infoturistica
+_core:
+  default_config_hash: m8vufMIhUdapz6D9rZBnK5zB5No6ITrukZKJu9hODyk
+id: infoturistica_powered
+theme: infoturistica
+region: footer
+weight: -6
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

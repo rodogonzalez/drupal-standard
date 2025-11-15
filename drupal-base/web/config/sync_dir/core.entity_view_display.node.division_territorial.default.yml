@@ -1,0 +1,28 @@
+uuid: 76ff21ac-4ba7-4d17-9e00-d06b89463d92
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.division_territorial.body
+    - node.type.division_territorial
+  module:
+    - text
+    - user
+id: node.division_territorial.default
+targetEntityType: node
+bundle: division_territorial
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

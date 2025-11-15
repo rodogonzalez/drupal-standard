@@ -1,0 +1,33 @@
+uuid: 024ebb77-005e-403f-ad0d-aef05c482fa3
+langcode: es
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:13b3ba22-19d8-49e9-8fc1-baa10ed6b57f'
+  module:
+    - block_content
+    - user
+  theme:
+    - claro
+id: internaluse
+theme: claro
+region: highlighted
+weight: -8
+provider: null
+plugin: 'block_content:13b3ba22-19d8-49e9-8fc1-baa10ed6b57f'
+settings:
+  id: 'block_content:13b3ba22-19d8-49e9-8fc1-baa10ed6b57f'
+  label: 'Internal Use'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  user_role:
+    id: user_role
+    negate: false
+    context_mapping:
+      user: '@user.current_user_context:current_user'
+    roles:
+      administrator: administrator

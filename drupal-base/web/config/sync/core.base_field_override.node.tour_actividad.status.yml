@@ -1,0 +1,22 @@
+uuid: a6ba3c8d-6233-430a-a02d-c38c50ec5638
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.tour_actividad
+id: node.tour_actividad.status
+field_name: status
+entity_type: node
+bundle: tour_actividad
+label: Publicado
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Activado
+  off_label: Desactivado
+field_type: boolean

@@ -1,0 +1,23 @@
+uuid: 4b2d8cb8-554f-4fc9-8e0d-83b1d15e66bc
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.seguros
+  module:
+    - text
+id: node.seguros.body
+field_name: body
+entity_type: node
+bundle: seguros
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

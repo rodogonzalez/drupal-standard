@@ -1,0 +1,8 @@
+uuid: 0e568415-7394-42cc-a5ae-ce6a1c4c8cfb
+langcode: en
+status: true
+dependencies: {  }
+id: home_hero
+label: 'Home Site Selector'
+revision: 0
+description: 'this is the main hero block for the home page'

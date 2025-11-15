@@ -1,0 +1,21 @@
+uuid: 6a3e720b-4382-4956-812d-98a3ee31b2fd
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_codigo_pais_aeropuerto
+    - node.type.aeropuertos
+  module:
+    - text
+id: node.aeropuertos.field_codigo_pais_aeropuerto
+field_name: field_codigo_pais_aeropuerto
+entity_type: node
+bundle: aeropuertos
+label: 'Codigo Pais Aeropuerto'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text

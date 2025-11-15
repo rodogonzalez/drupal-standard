@@ -1,0 +1,29 @@
+.divisiones_territoriales{
+    &_destinos{
+        .card_destino{
+            padding:5px;
+            background-color:#000;
+            img{
+                object-fit: cover;                
+                width:200px;
+                height:140px;
+                
+            }
+
+        }
+    }
+    .fotografias{
+
+        .field__item{
+            display:inline-block;
+            width: 300px;
+            padding:5px;
+            img{
+                object-fit: cover;
+                height: 150px;
+                width:290px;
+            }
+        }
+    }
+
+}

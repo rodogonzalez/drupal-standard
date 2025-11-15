@@ -1,0 +1,97 @@
+uuid: 9a8b6c2d-0104-4969-ae0d-8a0b373258d0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.pais.body
+    - field.field.node.pais.field_bandera
+    - field.field.node.pais.field_codigo_de_telefono
+    - field.field.node.pais.field_idiomas
+    - field.field.node.pais.field_mapa
+    - field.field.node.pais.field_requisitos_migratorios
+    - field.field.node.pais.field_video_pais
+    - node.type.pais
+  module:
+    - image
+    - text
+    - user
+    - youtube
+id: node.pais.default
+targetEntityType: node
+bundle: pais
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_bandera:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_codigo_de_telefono:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_idiomas:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_mapa:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_requisitos_migratorios:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_video_pais:
+    type: youtube_video
+    label: above
+    settings:
+      youtube_size: 450x315
+      youtube_width: ''
+      youtube_height: ''
+      youtube_autoplay: false
+      youtube_mute: false
+      youtube_loop: false
+      youtube_controls: false
+      youtube_autohide: false
+      youtube_iv_load_policy: false
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

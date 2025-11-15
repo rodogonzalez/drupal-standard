@@ -1,0 +1,11 @@
+uuid: d82f0f39-f2ad-49a3-99c9-8c8fe5cb7d44
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.tipos_de_actividades
+id: node.tipos_de_actividades
+target_entity_type_id: node
+target_bundle: tipos_de_actividades
+default_langcode: site_default
+language_alterable: false

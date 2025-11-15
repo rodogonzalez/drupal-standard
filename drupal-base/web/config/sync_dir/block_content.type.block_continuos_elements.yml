@@ -1,0 +1,8 @@
+uuid: f3b7a63c-da07-4259-a57a-6d895c48ce74
+langcode: en
+status: true
+dependencies: {  }
+id: block_continuos_elements
+label: 'Block Continuos Elements'
+revision: 0
+description: 'This is a cointainer of contious row blocks with an arrow that makes a chain of elements'

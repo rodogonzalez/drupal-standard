@@ -1,0 +1,30 @@
+uuid: 92e37d0e-b756-4f75-955c-8faf7ebf3f44
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:hero_landing:fe8a1e00-8df0-4940-9b4b-59786713b3ab'
+  module:
+    - block_content
+    - system
+  theme:
+    - vuelaok
+id: vuelaok_australiahero
+theme: vuelaok
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:fe8a1e00-8df0-4940-9b4b-59786713b3ab'
+settings:
+  id: 'block_content:fe8a1e00-8df0-4940-9b4b-59786713b3ab'
+  label: 'Australia : Hero'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /australia

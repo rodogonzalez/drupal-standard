@@ -1,0 +1,41 @@
+uuid: d29ded81-e5c6-416f-b3d8-ec58ccbbf2cf
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_continuos_elements
+    - field.field.block_content.block_continuos_elements.field_block_continuos_title
+    - field.field.block_content.block_continuos_elements.field_elements
+    - field.field.block_content.block_continuos_elements.field_row_style
+  module:
+    - options
+id: block_content.block_continuos_elements.default
+targetEntityType: block_content
+bundle: block_continuos_elements
+mode: default
+content:
+  field_block_continuos_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_elements:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_row_style:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

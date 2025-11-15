@@ -1,0 +1,17 @@
+{
+	"dev_url_path": "dev.mod.theipis.in",	
+	"developers": [
+		"jazmin_guo",
+		"jill_barquero",
+		"cristhian_castillo",
+		"federico_dip",
+		"rodolfo_gonzalez",
+		"ken_colvin"
+	], 
+	"projects": [
+		"infrastructure-inventory",
+		"server-work-orders",
+		"time-tracker",
+		"transplants"		
+	]	
+}

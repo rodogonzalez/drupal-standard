@@ -1,0 +1,11 @@
+uuid: 98781c2e-f413-4383-8a58-2725fb2f3470
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.aerolineas
+id: node.aerolineas
+target_entity_type_id: node
+target_bundle: aerolineas
+default_langcode: site_default
+language_alterable: false

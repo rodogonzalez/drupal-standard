@@ -1,0 +1,21 @@
+uuid: 0f35c98c-86d4-4b99-8f9e-71025a3c890d
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_politicas_covid19
+    - node.type.paises
+  module:
+    - text
+id: node.paises.field_politicas_covid19
+field_name: field_politicas_covid19
+entity_type: node
+bundle: paises
+label: 'Politicas y Requisitos Migratorias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

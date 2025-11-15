@@ -1,0 +1,30 @@
+uuid: 8bebbf5d-f649-4aee-831c-59bf293040d1
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:hero_landing:8be8d77c-3471-4e85-a0ff-f35ea3598775'
+  module:
+    - block_content
+    - system
+  theme:
+    - vuelaok
+id: vuelaok_argentinahero
+theme: vuelaok
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:8be8d77c-3471-4e85-a0ff-f35ea3598775'
+settings:
+  id: 'block_content:8be8d77c-3471-4e85-a0ff-f35ea3598775'
+  label: 'Argentina : Hero'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /argentina

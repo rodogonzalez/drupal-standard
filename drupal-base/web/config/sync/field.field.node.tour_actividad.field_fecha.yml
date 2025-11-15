@@ -1,0 +1,24 @@
+uuid: 983fc638-5c0e-437b-857a-5e4b8903ea08
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fecha
+    - node.type.tour_actividad
+  module:
+    - datetime
+id: node.tour_actividad.field_fecha
+field_name: field_fecha
+entity_type: node
+bundle: tour_actividad
+label: Fecha
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    default_date_type: relative
+    default_date: '+8 days'
+default_value_callback: ''
+settings: {  }
+field_type: datetime

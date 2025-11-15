@@ -1,0 +1,23 @@
+uuid: a805484a-cbb1-4563-95e7-a75ec71546cc
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_precio
+    - node.type.tour_actividad
+id: node.tour_actividad.field_precio
+field_name: field_precio
+entity_type: node
+bundle: tour_actividad
+label: Precio
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

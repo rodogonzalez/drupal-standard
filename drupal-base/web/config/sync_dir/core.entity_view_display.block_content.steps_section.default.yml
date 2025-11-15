@@ -1,0 +1,22 @@
+uuid: a7910bce-b210-42a2-a073-826f4968f262
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.steps_section
+    - field.field.block_content.steps_section.field_steps
+id: block_content.steps_section.default
+targetEntityType: block_content
+bundle: steps_section
+mode: default
+content:
+  field_steps:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

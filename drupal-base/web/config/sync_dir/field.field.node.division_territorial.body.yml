@@ -1,0 +1,24 @@
+uuid: 0951338e-9728-4bf6-a8a7-696b8cdd8a62
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.division_territorial
+  module:
+    - text
+id: node.division_territorial.body
+field_name: body
+entity_type: node
+bundle: division_territorial
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

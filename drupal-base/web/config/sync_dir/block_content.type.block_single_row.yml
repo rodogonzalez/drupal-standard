@@ -1,0 +1,8 @@
+uuid: e4566ad7-0d36-4148-984d-4838258f4eb6
+langcode: en
+status: true
+dependencies: {  }
+id: block_single_row
+label: 'Block Single Row'
+revision: 0
+description: ''

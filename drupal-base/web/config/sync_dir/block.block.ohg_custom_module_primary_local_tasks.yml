@@ -1,0 +1,22 @@
+uuid: c21c7216-8430-492b-bacd-c359cd238f46
+langcode: en
+status: true
+dependencies:
+  theme:
+    - ohg_custom_module
+_core:
+  default_config_hash: nGE3EoPQQaQCuqTUtZgw0-KIzmrqdKDzdNQf2JyPUt4
+id: ohg_custom_module_primary_local_tasks
+theme: ohg_custom_module
+region: breadcrumb
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Primary tabs'
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: false
+visibility: {  }

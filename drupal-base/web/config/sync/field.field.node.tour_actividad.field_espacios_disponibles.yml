@@ -1,0 +1,23 @@
+uuid: 33babb01-bab6-49a5-af1a-6d2bb0a017f1
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_espacios_disponibles
+    - node.type.tour_actividad
+id: node.tour_actividad.field_espacios_disponibles
+field_name: field_espacios_disponibles
+entity_type: node
+bundle: tour_actividad
+label: 'Espacios Disponibles'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 2
+  max: 25
+  prefix: ''
+  suffix: personas
+field_type: integer

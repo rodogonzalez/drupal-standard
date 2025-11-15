@@ -1,0 +1,24 @@
+uuid: f77c2b37-9a59-4e18-9d20-2d73c5c39688
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_single_row
+    - field.storage.block_content.field_row_description
+    - filter.format.ckeditor
+  module:
+    - text
+id: block_content.block_single_row.field_row_description
+field_name: field_row_description
+entity_type: block_content
+bundle: block_single_row
+label: 'Row Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - ckeditor
+field_type: text_long

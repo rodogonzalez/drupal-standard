@@ -1,0 +1,11 @@
+name: Node values
+description: Get the values from a node.
+
+type: module
+# version: 1.0
+core_version_requirement: ^9 || ^10
+
+# Information added by Drupal.org packaging script on 2024-07-16
+version: '1.0.3'
+project: 'node_field_values'
+datestamp: 1721089528

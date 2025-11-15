@@ -1,0 +1,11 @@
+uuid: 764dfaed-25dc-4c80-9cca-6e13f9d87ccb
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.paises
+id: node.paises
+target_entity_type_id: node
+target_bundle: paises
+default_langcode: site_default
+language_alterable: false

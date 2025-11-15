@@ -1,0 +1,92 @@
+uuid: b6686eff-4056-407c-b407-cbb39d4a310a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.step_block
+    - field.field.block_content.step_block.field_cta
+    - field.field.block_content.step_block.field_description
+    - field.field.block_content.step_block.field_side_description_type
+    - field.field.block_content.step_block.field_side_image_description
+    - field.field.block_content.step_block.field_side_video_url
+    - field.field.block_content.step_block.field_text_side
+    - field.field.block_content.step_block.field_text_side_description
+    - field.field.block_content.step_block.field_title
+  module:
+    - image
+    - link
+    - options
+    - text
+id: block_content.step_block.default
+targetEntityType: block_content
+bundle: step_block
+mode: default
+content:
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_side_description_type:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_side_image_description:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_side_video_url:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_text_side:
+    type: list_key
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_text_side_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

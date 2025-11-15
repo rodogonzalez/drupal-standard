@@ -1,0 +1,22 @@
+uuid: f2c66223-a29e-4041-93ed-0b41a7621d61
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.agencias
+id: node.agencias.status
+field_name: status
+entity_type: node
+bundle: agencias
+label: Publicado
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Activado
+  off_label: Desactivado
+field_type: boolean

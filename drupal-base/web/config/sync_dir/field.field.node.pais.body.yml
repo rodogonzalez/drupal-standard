@@ -1,0 +1,24 @@
+uuid: 8e4295f2-f170-45fb-8c05-5a3624fe9a28
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.pais
+  module:
+    - text
+id: node.pais.body
+field_name: body
+entity_type: node
+bundle: pais
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

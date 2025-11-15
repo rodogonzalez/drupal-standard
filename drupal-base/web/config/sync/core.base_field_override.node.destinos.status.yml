@@ -1,0 +1,22 @@
+uuid: 6e35c72e-386e-452c-9c93-2b7aa91b58ca
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.destinos
+id: node.destinos.status
+field_name: status
+entity_type: node
+bundle: destinos
+label: Publicado
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Activado
+  off_label: Desactivado
+field_type: boolean

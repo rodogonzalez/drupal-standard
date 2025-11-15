@@ -1,0 +1,27 @@
+@import "../../node_modules/bootstrap/scss/bootstrap";
+
+// Required
+@import "../../node_modules/bootstrap/scss/functions";
+
+//@import 'base/variables.scss';
+@import '../../node_modules/bootstrap/scss/mixins';
+@import '../../node_modules/bootstrap/scss/functions';
+@import '../../node_modules/bootstrap/scss/variables';
+@import '../../node_modules/bootstrap/scss/variables-dark';
+@import '../../node_modules/bootstrap/scss/maps';
+@import '../../node_modules/bootstrap/scss/utilities';
+
+@import '../../node_modules/animate.css/animate.css';
+@import 'constants.scss';
+@import 'global-views';
+@import 'aerolineas';
+@import 'paises';
+@import 'noticias';
+@import 'divisiones_territoriales';
+@import 'mobile-presets';
+
+
+.animated-element{
+  opacity: 0;
+
+}

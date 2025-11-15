@@ -1,0 +1,30 @@
+uuid: 801af614-fec5-41d0-9a66-27e683283d17
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:hero_landing:edae54e5-0efd-4c3a-838a-2c0c0c75fc6d'
+  module:
+    - block_content
+    - system
+  theme:
+    - vuelaok
+id: vuelaok_costaricahero
+theme: vuelaok
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:edae54e5-0efd-4c3a-838a-2c0c0c75fc6d'
+settings:
+  id: 'block_content:edae54e5-0efd-4c3a-838a-2c0c0c75fc6d'
+  label: 'Costa Rica : Hero'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /costa-rica

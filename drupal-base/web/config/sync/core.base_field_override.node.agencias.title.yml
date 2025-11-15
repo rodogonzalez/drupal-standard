@@ -1,0 +1,18 @@
+uuid: 0fe787d4-305f-43e7-ba41-657b31f8cf5e
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.agencias
+id: node.agencias.title
+field_name: title
+entity_type: node
+bundle: agencias
+label: 'Nombre de Agencia'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,29 @@
+uuid: 3b55c30a-49e3-404f-9564-98174ba48c6a
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_aerolineas
+    - node.type.aerolineas
+    - node.type.promociones
+id: node.promociones.field_aerolineas
+field_name: field_aerolineas
+entity_type: node
+bundle: promociones
+label: Aerolineas
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      aerolineas: aerolineas
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

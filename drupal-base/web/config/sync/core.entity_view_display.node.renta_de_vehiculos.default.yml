@@ -1,0 +1,38 @@
+uuid: 5e50a03d-d2bd-41e1-aaff-3160d2f9d75f
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.renta_de_vehiculos.body
+    - field.field.node.renta_de_vehiculos.field_pais_rent_a_car
+    - node.type.renta_de_vehiculos
+  module:
+    - text
+    - user
+id: node.renta_de_vehiculos.default
+targetEntityType: node
+bundle: renta_de_vehiculos
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_pais_rent_a_car:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

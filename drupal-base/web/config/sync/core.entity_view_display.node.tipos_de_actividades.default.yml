@@ -1,0 +1,29 @@
+uuid: e320b383-2a6a-4b32-9c60-01a6739afeeb
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.tipos_de_actividades.body
+    - node.type.tipos_de_actividades
+  module:
+    - text
+    - user
+id: node.tipos_de_actividades.default
+targetEntityType: node
+bundle: tipos_de_actividades
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

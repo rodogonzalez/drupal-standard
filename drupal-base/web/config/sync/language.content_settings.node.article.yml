@@ -1,0 +1,11 @@
+uuid: 87980c07-10da-4a0b-8a3c-05e00f43c448
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.article
+id: node.article
+target_entity_type_id: node
+target_bundle: article
+default_langcode: site_default
+language_alterable: false

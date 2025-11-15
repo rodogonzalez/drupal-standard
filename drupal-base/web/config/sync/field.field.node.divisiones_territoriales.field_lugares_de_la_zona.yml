@@ -1,0 +1,28 @@
+uuid: 3f7b488b-1bab-48f7-995e-d63d265eafbb
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_lugares_de_la_zona
+    - node.type.destinos
+    - node.type.divisiones_territoriales
+id: node.divisiones_territoriales.field_lugares_de_la_zona
+field_name: field_lugares_de_la_zona
+entity_type: node
+bundle: divisiones_territoriales
+label: 'Lugares de la Zona'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      destinos: destinos
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

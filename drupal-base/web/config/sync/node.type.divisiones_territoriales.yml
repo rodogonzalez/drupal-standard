@@ -1,0 +1,18 @@
+uuid: abe18bae-c124-4293-a532-17a7738c5c73
+langcode: es
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Divisiones Territoriales'
+type: divisiones_territoriales
+description: 'Provincias/departamentos de un pais, por ejemplo Guanacaste a Costa Rica, como Bogota a Colombia, Ciudad de Mexico a Mexico,'
+help: ''
+new_revision: false
+preview_mode: 0
+display_submitted: false

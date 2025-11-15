@@ -1,0 +1,22 @@
+uuid: f456e9a8-901d-4f5e-b6ba-5ea98ab8fa51
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.promociones
+id: node.promociones.promote
+field_name: promote
+entity_type: node
+bundle: promociones
+label: 'Promocionado a la página principal'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Activado
+  off_label: Desactivado
+field_type: boolean

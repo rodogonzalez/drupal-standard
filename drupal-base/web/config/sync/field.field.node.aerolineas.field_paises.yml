@@ -1,0 +1,28 @@
+uuid: 87bce112-bd64-4add-be6d-30e239519c1e
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_paises
+    - node.type.aerolineas
+    - node.type.paises
+id: node.aerolineas.field_paises
+field_name: field_paises
+entity_type: node
+bundle: aerolineas
+label: Paises
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      paises: paises
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

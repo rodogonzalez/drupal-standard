@@ -1,0 +1,22 @@
+uuid: eae6caa8-39a7-4c44-b79f-df6fbc3416df
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ohg_custom_module
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: ohg_custom_module_content
+theme: ohg_custom_module
+region: content
+weight: -3
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

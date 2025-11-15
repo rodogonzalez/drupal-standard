@@ -1,0 +1,22 @@
+uuid: c5a73875-12c9-49b4-a95a-c7a3f4a792af
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - here2assit
+_core:
+  default_config_hash: a0Yyx1GeyKarZ4T_yXQBR_ZFKnXiFLtxAb6gWLd8nr0
+id: here2assit_content
+theme: here2assit
+region: content
+weight: 2
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

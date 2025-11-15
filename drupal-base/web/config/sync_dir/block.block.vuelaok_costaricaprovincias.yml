@@ -1,0 +1,30 @@
+uuid: 0bd9a6a8-153d-4fc1-88fb-bda2e0ec6bb9
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:steps_section:582f9bd4-38bd-448f-a6dd-2a4b282b8f5f'
+  module:
+    - block_content
+    - system
+  theme:
+    - vuelaok
+id: vuelaok_costaricaprovincias
+theme: vuelaok
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:582f9bd4-38bd-448f-a6dd-2a4b282b8f5f'
+settings:
+  id: 'block_content:582f9bd4-38bd-448f-a6dd-2a4b282b8f5f'
+  label: 'Costa Rica : Provincias'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /costa-rica

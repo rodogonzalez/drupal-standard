@@ -1,0 +1,27 @@
+uuid: 7b56dec7-6013-46c1-ad7e-ef00ce809e0d
+langcode: es
+status: false
+dependencies:
+  config:
+    - system.menu.tools
+  module:
+    - system
+  theme:
+    - infoturistica
+_core:
+  default_config_hash: CG1WNOMFiVU_N3RDFdIfjrJepH-HcysXEoc-1kOttYA
+id: infoturistica_tools
+theme: infoturistica
+region: sidebar_first
+weight: -6
+provider: null
+plugin: 'system_menu_block:tools'
+settings:
+  id: 'system_menu_block:tools'
+  label: Tools
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

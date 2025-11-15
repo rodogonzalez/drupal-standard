@@ -1,0 +1,26 @@
+uuid: de1a9d7f-22de-4309-9868-fbfa8b8e9866
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.column_box
+    - field.storage.block_content.field_column_content
+    - filter.format.ckeditor
+    - filter.format.plain_text
+  module:
+    - text
+id: block_content.column_box.field_column_content
+field_name: field_column_content
+entity_type: block_content
+bundle: column_box
+label: 'Column Content'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - ckeditor
+    - plain_text
+field_type: text_long

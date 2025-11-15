@@ -1,0 +1,11 @@
+uuid: db0175a4-0d4e-46f0-8bd0-670bc208404a
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.divisiones_territoriales
+id: node.divisiones_territoriales
+target_entity_type_id: node
+target_bundle: divisiones_territoriales
+default_langcode: site_default
+language_alterable: false

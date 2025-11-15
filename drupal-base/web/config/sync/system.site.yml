@@ -1,0 +1,15 @@
+_core:
+  default_config_hash: yTxtFqBHnEWxQswuWvkjE8mKw2t8oKuCL1q8KnfHuGE
+langcode: es
+uuid: 0e2eee3c-351e-454d-ad42-3ab695d66412
+name: 'Info Turistica'
+mail: info@vuelaok.com
+slogan: ''
+page:
+  403: ''
+  404: ''
+  front: /inicio
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: es
+mail_notification: ''

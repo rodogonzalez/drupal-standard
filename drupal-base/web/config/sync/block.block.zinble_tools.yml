@@ -1,0 +1,27 @@
+uuid: 2a1aad15-903a-42c7-aa42-daeec168574f
+langcode: es
+status: false
+dependencies:
+  config:
+    - system.menu.tools
+  module:
+    - system
+  theme:
+    - zinble
+_core:
+  default_config_hash: CG1WNOMFiVU_N3RDFdIfjrJepH-HcysXEoc-1kOttYA
+id: zinble_tools
+theme: zinble
+region: sidebar_first
+weight: -9
+provider: null
+plugin: 'system_menu_block:tools'
+settings:
+  id: 'system_menu_block:tools'
+  label: Tools
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

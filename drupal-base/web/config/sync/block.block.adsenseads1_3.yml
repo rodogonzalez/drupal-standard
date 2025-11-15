@@ -1,0 +1,25 @@
+uuid: 8c339dfa-07e0-4038-9837-e392f0e1c523
+langcode: es
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:28d6c5a2-9c6a-420b-94ce-75f8d4421596'
+  module:
+    - block_content
+  theme:
+    - seven
+id: adsenseads1_3
+theme: seven
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:28d6c5a2-9c6a-420b-94ce-75f8d4421596'
+settings:
+  id: 'block_content:28d6c5a2-9c6a-420b-94ce-75f8d4421596'
+  label: adsense-ads1
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

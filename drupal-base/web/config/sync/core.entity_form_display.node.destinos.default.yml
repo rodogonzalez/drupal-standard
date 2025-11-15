@@ -1,0 +1,95 @@
+uuid: f1800a5a-7f6e-49c8-9f72-4af65d794df6
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.destinos.body
+    - field.field.node.destinos.field_departamento_provincia
+    - field.field.node.destinos.field_destinos_fotografias
+    - field.field.node.destinos.field_video
+    - image.style.thumbnail
+    - node.type.destinos
+  module:
+    - image
+    - path
+    - text
+    - youtube
+id: node.destinos.default
+targetEntityType: node
+bundle: destinos
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 8
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  field_departamento_provincia:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_destinos_fotografias:
+    type: image_image
+    weight: 7
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_video:
+    type: youtube
+    weight: 6
+    region: content
+    settings:
+      placeholder_url: ''
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  promote:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  sticky:
+    type: boolean_checkbox
+    weight: 2
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  langcode: true
+  uid: true

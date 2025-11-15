@@ -1,0 +1,42 @@
+uuid: aacbb8fa-f664-4eef-b75e-dc8d1bb2b85e
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.pais.body
+    - field.field.node.pais.field_bandera
+    - field.field.node.pais.field_codigo_de_telefono
+    - field.field.node.pais.field_idiomas
+    - field.field.node.pais.field_mapa
+    - field.field.node.pais.field_requisitos_migratorios
+    - field.field.node.pais.field_video_pais
+    - node.type.pais
+  module:
+    - text
+    - user
+id: node.pais.teaser
+targetEntityType: node
+bundle: pais
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_bandera: true
+  field_codigo_de_telefono: true
+  field_idiomas: true
+  field_mapa: true
+  field_requisitos_migratorios: true
+  field_video_pais: true

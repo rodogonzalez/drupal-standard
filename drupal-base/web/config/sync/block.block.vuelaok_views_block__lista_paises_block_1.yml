@@ -1,0 +1,24 @@
+uuid: d91b960e-b682-4c9c-8018-24d2dc9d7aab
+langcode: es
+status: true
+dependencies:
+  config:
+    - views.view.lista_paises
+  module:
+    - views
+  theme:
+    - vuelaok
+id: vuelaok_views_block__lista_paises_block_1
+theme: vuelaok
+region: footer_custom_top
+weight: 0
+provider: null
+plugin: 'views_block:lista_paises-block_1'
+settings:
+  id: 'views_block:lista_paises-block_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility: {  }

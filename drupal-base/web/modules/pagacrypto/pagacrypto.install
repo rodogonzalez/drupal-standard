@@ -1,0 +1,58 @@
+<?php
+
+/**
+ * @file
+ * Install, update and uninstall functions for the pagacrypto module.
+ */
+
+use Drupal\Core\Database\Schema;
+
+function pagacrypto_schema()
+{
+  $schema['payments'] = [
+    'description' => 'Table to store payment records',
+    'fields'      => [
+      'id'          => [
+        'type'     => 'serial',
+        'not null' => TRUE,
+      ],
+      'amount'      => [
+        'type'     => 'float',
+        'not null' => TRUE,
+      ],
+      'description' => [
+        'type'     => 'varchar',
+        'length'   => 255,
+        'not null' => FALSE,
+      ],
+      'created'     => [
+        'type'     => 'int',
+        'not null' => TRUE,
+        'default'  => 0,
+      ],
+    ],
+    'primary key' => ['id'],
+  ];
+
+  $schema['orders'] = [
+    'description' => 'Table to store orders payment  records',
+    'fields'      => [
+      'id'                            => ['type' => 'serial', 'not null' => TRUE,],
+      'amount'                        => ['type' => 'float', 'not null' => TRUE,],
+      'description'                   => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'created'                       => ['type' => 'int', 'not null' => TRUE, 'default' => 0,],
+      'user_id'                       => ['type' => 'int', 'not null' => TRUE, 'default' => 0,],
+      'status'                        => ['type' => 'varchar', 'length' => 10, 'not null' => FALSE,],
+      'currency'                      => ['type' => 'varchar', 'length' => 3, 'not null' => FALSE,],
+      'cryto_wallet_address_receiver' => ['type' => 'varchar', 'length' => 64, 'not null' => FALSE,],
+      'crypto_wallet_total_amount'    => ['type' => 'float', 'not null' => TRUE,],
+      'crypto_wallet_total_paid'      => ['type' => 'float', 'not null' => TRUE,],
+      'crypto_wallet_transaction'     => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'completed_at'                  => ['type' => 'int', 'not null' => TRUE, 'default' => 0,],
+
+    ],
+    'primary key' => ['id'],
+  ];
+
+  return $schema;
+}

@@ -1,0 +1,8 @@
+uuid: 3619b813-97d0-4d2d-bdc8-b7c626944764
+langcode: en
+status: true
+dependencies: {  }
+id: custom_html_text
+label: 'Custom HTML Text'
+revision: 0
+description: ''

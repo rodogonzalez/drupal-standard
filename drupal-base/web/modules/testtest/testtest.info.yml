@@ -1,0 +1,5 @@
+name: 'testtest'
+type: module
+description: 'teste'
+package: Custom
+core_version_requirement: ^10 || ^11

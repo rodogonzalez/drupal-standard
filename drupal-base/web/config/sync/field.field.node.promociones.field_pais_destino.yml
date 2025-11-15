@@ -1,0 +1,29 @@
+uuid: 877d8a0d-51c1-41b0-90c2-c90f5f06e2ec
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pais_destino
+    - node.type.paises
+    - node.type.promociones
+id: node.promociones.field_pais_destino
+field_name: field_pais_destino
+entity_type: node
+bundle: promociones
+label: 'Pais Destino'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      paises: paises
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

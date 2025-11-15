@@ -1,0 +1,8 @@
+uuid: fce54e36-bb42-4aa3-80bc-8d0e6dfdfe6e
+langcode: en
+status: true
+dependencies: {  }
+id: block_tab_content
+label: 'Block Tab Content'
+revision: 0
+description: 'This is a container of single tabs objects'

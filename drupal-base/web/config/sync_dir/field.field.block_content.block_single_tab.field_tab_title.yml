@@ -1,0 +1,19 @@
+uuid: 79005ded-fa65-4a53-9a92-99c7bafd30da
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_single_tab
+    - field.storage.block_content.field_tab_title
+id: block_content.block_single_tab.field_tab_title
+field_name: field_tab_title
+entity_type: block_content
+bundle: block_single_tab
+label: Title
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,14 @@
+uuid: f3ee5738-f0ca-4cb2-95ac-70add3af2592
+langcode: es
+status: true
+dependencies:
+  config:
+    - user.role.creador_de_contenido
+  module:
+    - user
+id: user_remove_role_action.creador_de_contenido
+label: 'Elimina el rol Creador de Contenido al(los) usuario(s) seleccionado(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: creador_de_contenido

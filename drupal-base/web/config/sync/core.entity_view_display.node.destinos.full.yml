@@ -1,0 +1,71 @@
+uuid: 1f952e32-420f-4681-a1d7-b20102961c66
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.full
+    - field.field.node.destinos.body
+    - field.field.node.destinos.field_departamento_provincia
+    - field.field.node.destinos.field_destinos_fotografias
+    - field.field.node.destinos.field_video
+    - image.style.large
+    - node.type.destinos
+  module:
+    - image
+    - text
+    - user
+    - youtube
+id: node.destinos.full
+targetEntityType: node
+bundle: destinos
+mode: full
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_departamento_provincia:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_destinos_fotografias:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: large
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_video:
+    type: youtube_video
+    label: hidden
+    settings:
+      youtube_size: 450x315
+      youtube_width: ''
+      youtube_height: ''
+      youtube_autoplay: false
+      youtube_mute: false
+      youtube_loop: false
+      youtube_controls: false
+      youtube_autohide: false
+      youtube_iv_load_policy: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden:
+  langcode: true

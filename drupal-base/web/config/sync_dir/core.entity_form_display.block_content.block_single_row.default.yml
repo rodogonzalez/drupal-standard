@@ -1,0 +1,68 @@
+uuid: d73c90a1-1dc3-44dc-b211-1f82e68f2520
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_single_row
+    - field.field.block_content.block_single_row.field_row_cta
+    - field.field.block_content.block_single_row.field_row_description
+    - field.field.block_content.block_single_row.field_row_image
+    - field.field.block_content.block_single_row.field_row_title
+    - image.style.thumbnail
+  module:
+    - field_layout
+    - image
+    - layout_discovery
+    - link
+    - text
+third_party_settings:
+  field_layout:
+    id: layout_onecol
+    settings:
+      label: ''
+id: block_content.block_single_row.default
+targetEntityType: block_content
+bundle: block_single_row
+mode: default
+content:
+  field_row_cta:
+    type: link_default
+    weight: 4
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_row_description:
+    type: text_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_row_image:
+    type: image_image
+    weight: 2
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_row_title:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

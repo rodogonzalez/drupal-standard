@@ -1,0 +1,28 @@
+uuid: 70d65685-c326-4dae-96d1-f135c72e544c
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_departamento_provincia
+    - node.type.destinos
+    - node.type.divisiones_territoriales
+id: node.destinos.field_departamento_provincia
+field_name: field_departamento_provincia
+entity_type: node
+bundle: destinos
+label: 'Departamento / Provincia'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      divisiones_territoriales: divisiones_territoriales
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

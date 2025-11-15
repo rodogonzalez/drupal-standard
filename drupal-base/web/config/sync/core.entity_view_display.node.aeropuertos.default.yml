@@ -1,0 +1,65 @@
+uuid: e780f0e1-2c89-4c1a-8fef-1786fceb0f23
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.aeropuertos.body
+    - field.field.node.aeropuertos.field_aerolineas_con_vuelos
+    - field.field.node.aeropuertos.field_codigo_pais_aeropuerto
+    - field.field.node.aeropuertos.field_divisiones_territoriales
+    - field.field.node.aeropuertos.field_pais
+    - node.type.aeropuertos
+  module:
+    - text
+    - user
+id: node.aeropuertos.default
+targetEntityType: node
+bundle: aeropuertos
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_aerolineas_con_vuelos:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: teaser
+      link: false
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_codigo_pais_aeropuerto:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_divisiones_territoriales:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_pais:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

@@ -1,0 +1,25 @@
+uuid: 8d25b767-9c60-4a61-85dc-b4fa8e264976
+langcode: en
+status: true
+dependencies:
+  module:
+    - editor
+name: CKEditor
+format: ckeditor
+weight: 0
+filters:
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: false
+    weight: -10
+    settings:
+      allowed_html: ''
+      filter_html_help: true
+      filter_html_nofollow: false
+  editor_file_reference:
+    id: editor_file_reference
+    provider: editor
+    status: true
+    weight: 0
+    settings: {  }

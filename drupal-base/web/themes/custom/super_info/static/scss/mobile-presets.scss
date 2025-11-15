@@ -1,0 +1,41 @@
+@include media-breakpoint-down(md) {    
+    .mobile-full-width{
+        width:90vw;
+        display:block;
+    }
+    .navbar-brand{
+        img{
+            max-width: 70vw;
+        }
+    }
+    
+    .view-id-aerolineas {
+
+        .views-view-responsive-grid--horizontal{
+            width:100vw;
+            display:block;
+            .views-view-responsive-grid__item{
+                width: 35vw;
+                display: inline-block;
+                margin-left:10px;
+                margin-bottom:10px;
+            }
+        }
+    }
+
+    .view-divisiones-territoriales{
+
+        .views-view-responsive-grid{
+            width:100vw;
+            display:block;
+            
+            .views-view-responsive-grid__item{
+                width: 85vw;
+                display: block;
+                margin-left:10px;
+                margin-bottom:10px;
+            }
+        }
+
+    }
+}

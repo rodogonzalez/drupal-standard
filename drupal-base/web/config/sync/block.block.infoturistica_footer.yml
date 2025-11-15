@@ -1,0 +1,27 @@
+uuid: b8d9e3d9-0096-4e21-9794-3a2aacf2f2f6
+langcode: es
+status: false
+dependencies:
+  config:
+    - system.menu.footer
+  module:
+    - system
+  theme:
+    - infoturistica
+_core:
+  default_config_hash: P8CnRTm9E_gf1uSVbY0Ouy7MboE6DL0u4xYPLFwUCjA
+id: infoturistica_footer
+theme: infoturistica
+region: header
+weight: -6
+provider: null
+plugin: 'system_menu_block:footer'
+settings:
+  id: 'system_menu_block:footer'
+  label: 'Quick Contact'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 1
+  expand_all_items: false
+visibility: {  }

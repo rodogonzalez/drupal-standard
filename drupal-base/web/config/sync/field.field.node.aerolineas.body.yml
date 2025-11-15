@@ -1,0 +1,23 @@
+uuid: 3a6a9ff4-b072-49b1-9a83-106b8b4778bf
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.aerolineas
+  module:
+    - text
+id: node.aerolineas.body
+field_name: body
+entity_type: node
+bundle: aerolineas
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

@@ -1,0 +1,31 @@
+uuid: e1fbd98a-c2e1-4545-b405-fc0283d21ff4
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_lista_de_destinos_lugares
+    - node.type.destinos
+    - node.type.divisiones_territoriales
+    - node.type.tour_actividad
+id: node.tour_actividad.field_lista_de_destinos_lugares
+field_name: field_lista_de_destinos_lugares
+entity_type: node
+bundle: tour_actividad
+label: 'Destinos Lugares a Visitar'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      destinos: destinos
+      divisiones_territoriales: divisiones_territoriales
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: destinos
+field_type: entity_reference

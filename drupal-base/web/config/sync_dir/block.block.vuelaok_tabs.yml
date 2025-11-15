@@ -1,0 +1,20 @@
+uuid: 1fe32f55-21cd-455d-892f-2b36711b475d
+langcode: en
+status: true
+dependencies:
+  theme:
+    - vuelaok
+id: vuelaok_tabs
+theme: vuelaok
+region: content
+weight: 0
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

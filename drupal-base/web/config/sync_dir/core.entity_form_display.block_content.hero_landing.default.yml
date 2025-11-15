@@ -1,0 +1,68 @@
+uuid: 2bec23c7-f507-4951-bb9e-baabb3948bd4
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hero_landing
+    - field.field.block_content.hero_landing.field_hero_cta
+    - field.field.block_content.hero_landing.field_hero_description
+    - field.field.block_content.hero_landing.field_hero_landing_title
+    - field.field.block_content.hero_landing.field_image
+    - image.style.thumbnail
+  module:
+    - field_layout
+    - image
+    - layout_discovery
+    - link
+    - text
+third_party_settings:
+  field_layout:
+    id: layout_onecol
+    settings:
+      label: ''
+id: block_content.hero_landing.default
+targetEntityType: block_content
+bundle: hero_landing
+mode: default
+content:
+  field_hero_cta:
+    type: link_default
+    weight: 3
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_hero_description:
+    type: text_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_hero_landing_title:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_image:
+    type: image_image
+    weight: 2
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

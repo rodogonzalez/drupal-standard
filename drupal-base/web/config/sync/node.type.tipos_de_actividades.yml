@@ -1,0 +1,18 @@
+uuid: 5dd3cbf3-b25b-4f34-a567-caa5357a426f
+langcode: es
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Tipos de Actividades'
+type: tipos_de_actividades
+description: ''
+help: ''
+new_revision: true
+preview_mode: 0
+display_submitted: true

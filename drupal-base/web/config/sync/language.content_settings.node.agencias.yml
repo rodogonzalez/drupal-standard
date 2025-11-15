@@ -1,0 +1,11 @@
+uuid: 27673249-229a-4694-9a78-1e2f315a855f
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.agencias
+id: node.agencias
+target_entity_type_id: node
+target_bundle: agencias
+default_langcode: site_default
+language_alterable: false

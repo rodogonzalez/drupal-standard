@@ -1,0 +1,19 @@
+uuid: 0a3dd8ac-c8d9-4ea9-9f9f-12b1bebc0e2f
+langcode: es
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_provincia_region
+field_name: field_provincia_region
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

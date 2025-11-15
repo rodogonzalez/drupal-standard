@@ -1,0 +1,20 @@
+uuid: fb05d14c-1b28-49e8-87ec-e5e96c2efd82
+langcode: es
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_espacios_disponibles
+field_name: field_espacios_disponibles
+entity_type: node
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

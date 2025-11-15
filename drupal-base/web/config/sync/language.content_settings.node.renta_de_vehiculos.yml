@@ -1,0 +1,11 @@
+uuid: 1b953679-30f0-4ad6-8e41-92840f5b47d5
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.renta_de_vehiculos
+id: node.renta_de_vehiculos
+target_entity_type_id: node
+target_bundle: renta_de_vehiculos
+default_langcode: site_default
+language_alterable: false

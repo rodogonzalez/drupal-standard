@@ -1,0 +1,28 @@
+uuid: 570c9d15-2f40-4001-8dc8-4251c1b7d33e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.aerolineas.body
+    - node.type.aerolineas
+  module:
+    - text
+    - user
+id: node.aerolineas.default
+targetEntityType: node
+bundle: aerolineas
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

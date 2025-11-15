@@ -1,0 +1,38 @@
+uuid: 03a16c24-0e6d-4409-a6c5-00d61028d4f9
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fotografias
+    - node.type.hospedajes
+  module:
+    - image
+id: node.hospedajes.field_fotografias
+field_name: field_fotografias
+entity_type: node
+bundle: hospedajes
+label: Fotografias
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'png gif jpg jpeg'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: false
+  alt_field_required: true
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

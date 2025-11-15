@@ -1,0 +1,55 @@
+uuid: c42e0548-e0df-41a2-926f-3c4a02366dd2
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.tour_actividad.body
+    - field.field.node.tour_actividad.field_agencia
+    - field.field.node.tour_actividad.field_espacios_disponibles
+    - field.field.node.tour_actividad.field_fecha
+    - field.field.node.tour_actividad.field_fotografias_tour
+    - field.field.node.tour_actividad.field_links
+    - field.field.node.tour_actividad.field_lista_de_destinos_lugares
+    - field.field.node.tour_actividad.field_pais
+    - field.field.node.tour_actividad.field_precio
+    - node.type.tour_actividad
+  module:
+    - datetime
+    - user
+id: node.tour_actividad.teaser
+targetEntityType: node
+bundle: tour_actividad
+mode: teaser
+content:
+  field_fecha:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_lista_de_destinos_lugares:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  body: true
+  field_agencia: true
+  field_espacios_disponibles: true
+  field_fotografias_tour: true
+  field_links: true
+  field_pais: true
+  field_precio: true
+  langcode: true

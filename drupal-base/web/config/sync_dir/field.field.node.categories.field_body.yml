@@ -1,0 +1,22 @@
+uuid: d1d782cd-c93e-4599-98c0-1886a87bbdbc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_body
+    - node.type.categories
+  module:
+    - text
+id: node.categories.field_body
+field_name: field_body
+entity_type: node
+bundle: categories
+label: body
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

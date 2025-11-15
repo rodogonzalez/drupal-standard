@@ -1,0 +1,52 @@
+uuid: 58dfe5e4-6b25-4aac-91ca-3ba0c0441c40
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.paises.field_aerolineas
+    - field.field.node.paises.field_aeropuertos
+    - field.field.node.paises.field_background_country
+    - field.field.node.paises.field_bandera
+    - field.field.node.paises.field_body
+    - field.field.node.paises.field_codigo_telefono
+    - field.field.node.paises.field_divisiones_territoriales
+    - field.field.node.paises.field_idioma
+    - field.field.node.paises.field_mapa_en_el_mundo
+    - field.field.node.paises.field_moneda
+    - field.field.node.paises.field_politicas_covid19
+    - field.field.node.paises.field_video_info
+    - node.type.paises
+  module:
+    - image
+    - user
+id: node.paises.teaser
+targetEntityType: node
+bundle: paises
+mode: teaser
+content:
+  field_bandera:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_aerolineas: true
+  field_aeropuertos: true
+  field_background_country: true
+  field_body: true
+  field_codigo_telefono: true
+  field_divisiones_territoriales: true
+  field_idioma: true
+  field_mapa_en_el_mundo: true
+  field_moneda: true
+  field_politicas_covid19: true
+  field_video_info: true
+  langcode: true
+  links: true

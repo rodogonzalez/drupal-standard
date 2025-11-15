@@ -1,0 +1,34 @@
+.node--type-articulos-noticias {
+  form,
+  h4,
+  h5 {
+    display: none;
+  }
+  .max-w-full {
+    strong,
+    img,
+    ul {
+      display: none;
+    }
+  }
+  .field--name-body {
+    p:last-child {
+      display: none;
+    }
+  }
+  .jetpack-video-wrapper{
+    display:none!important;
+  }
+  ul{
+    display:none!important;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .field--name-field-imagen-relacionada {
+    img {
+      width: 80vw !important;
+      object-fit: cover;
+    }
+  }
+}

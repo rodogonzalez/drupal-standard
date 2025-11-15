@@ -1,0 +1,22 @@
+uuid: a1880de7-f2aa-4504-8054-3d2258dc6b08
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.categories.field_body
+    - node.type.categories
+  module:
+    - user
+id: node.categories.teaser
+targetEntityType: node
+bundle: categories
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_body: true

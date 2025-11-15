@@ -1,0 +1,17 @@
+wellknown.settings:
+  type: config_object
+  label: 'Well-known settings'
+  mapping:
+    paths:
+      type: sequence
+      label: 'Well-known paths'
+      sequence:
+        type: mapping
+        label: 'Path'
+        mapping:
+          name:
+            type: string
+            label: 'Name of the path'
+          value:
+            type: string
+            label: 'Value of the path'

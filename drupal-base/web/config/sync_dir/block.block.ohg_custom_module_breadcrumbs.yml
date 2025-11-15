@@ -1,0 +1,22 @@
+uuid: 8f4dcb2f-ff32-4e30-a43c-0327a99310ab
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ohg_custom_module
+_core:
+  default_config_hash: VhBzWb7lMRtIOg9G7VSw_0uopi-7zXeHq4vXqqV1HFE
+id: ohg_custom_module_breadcrumbs
+theme: ohg_custom_module
+region: breadcrumb
+weight: -5
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

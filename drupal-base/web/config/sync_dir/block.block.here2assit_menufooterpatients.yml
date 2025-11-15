@@ -1,0 +1,25 @@
+uuid: d62a9125-d783-441c-823a-7738e718a5d7
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.menu-footer-patients
+  module:
+    - system
+  theme:
+    - here2assit
+id: here2assit_menufooterpatients
+theme: here2assit
+region: footer
+weight: 0
+provider: null
+plugin: 'system_menu_block:menu-footer-patients'
+settings:
+  id: 'system_menu_block:menu-footer-patients'
+  label: 'Menu Footer Patients'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

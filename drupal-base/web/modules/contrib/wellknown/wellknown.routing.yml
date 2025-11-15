@@ -1,0 +1,7 @@
+wellknown.settings_form:
+  path: '/admin/config/development/well-known'
+  defaults:
+    _form: '\Drupal\wellknown\Form\WellKnownSettingsForm'
+    _title: '.well-known paths'
+  requirements:
+    _permission: 'administer site configuration'

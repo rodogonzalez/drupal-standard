@@ -1,0 +1,27 @@
+uuid: 52844fbb-80df-4f72-bc12-457be00d291f
+langcode: es
+status: false
+dependencies:
+  config:
+    - system.menu.tools
+  module:
+    - system
+  theme:
+    - vuelaok
+_core:
+  default_config_hash: CG1WNOMFiVU_N3RDFdIfjrJepH-HcysXEoc-1kOttYA
+id: vuelaok_tools
+theme: vuelaok
+region: header
+weight: -9
+provider: null
+plugin: 'system_menu_block:tools'
+settings:
+  id: 'system_menu_block:tools'
+  label: Tools
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

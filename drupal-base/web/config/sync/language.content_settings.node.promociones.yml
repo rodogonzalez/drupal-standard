@@ -1,0 +1,11 @@
+uuid: 123a8e21-9405-42ce-b330-da925bb754dc
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.promociones
+id: node.promociones
+target_entity_type_id: node
+target_bundle: promociones
+default_langcode: site_default
+language_alterable: false

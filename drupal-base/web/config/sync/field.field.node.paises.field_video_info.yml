@@ -1,0 +1,21 @@
+uuid: fbf1c0d4-316d-4bab-8b4a-5be9f7941e8c
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_video_info
+    - node.type.paises
+  module:
+    - youtube
+id: node.paises.field_video_info
+field_name: field_video_info
+entity_type: node
+bundle: paises
+label: 'Video Informativo'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: youtube

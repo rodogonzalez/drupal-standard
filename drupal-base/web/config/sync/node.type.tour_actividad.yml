@@ -1,0 +1,18 @@
+uuid: a2a7ec06-18c0-48c9-99e1-35ed6b665bc3
+langcode: es
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Tour / Actividad'
+type: tour_actividad
+description: 'Actividades Recreativas como Eventos, Tours, Caminatas, etc... '
+help: ''
+new_revision: false
+preview_mode: 0
+display_submitted: false

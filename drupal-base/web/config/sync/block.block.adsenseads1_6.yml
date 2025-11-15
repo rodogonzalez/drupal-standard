@@ -1,0 +1,25 @@
+uuid: dff17760-a20d-4a1a-9be7-0011a259d556
+langcode: es
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:28d6c5a2-9c6a-420b-94ce-75f8d4421596'
+  module:
+    - block_content
+  theme:
+    - infoturistica
+id: adsenseads1_6
+theme: infoturistica
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:28d6c5a2-9c6a-420b-94ce-75f8d4421596'
+settings:
+  id: 'block_content:28d6c5a2-9c6a-420b-94ce-75f8d4421596'
+  label: adsense-ads1
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

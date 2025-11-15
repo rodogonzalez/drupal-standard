@@ -1,0 +1,100 @@
+uuid: 2c960ae9-d3fc-4e3f-a05b-2d11eb229591
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.divisiones_territoriales.field_actividades
+    - field.field.node.divisiones_territoriales.field_aeropuertos
+    - field.field.node.divisiones_territoriales.field_descripcion
+    - field.field.node.divisiones_territoriales.field_fotografias_region
+    - field.field.node.divisiones_territoriales.field_lugares_de_la_zona
+    - field.field.node.divisiones_territoriales.field_pais
+    - field.field.node.divisiones_territoriales.field_video_region
+    - image.style.large
+    - node.type.divisiones_territoriales
+  module:
+    - image
+    - text
+    - user
+    - youtube
+id: node.divisiones_territoriales.default
+targetEntityType: node
+bundle: divisiones_territoriales
+mode: default
+content:
+  field_actividades:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: teaser
+      link: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_aeropuertos:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_descripcion:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_fotografias_region:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: large
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_lugares_de_la_zona:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: teaser
+      link: false
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_pais:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: teaser
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_video_region:
+    type: youtube_video
+    label: hidden
+    settings:
+      youtube_size: 450x315
+      youtube_width: ''
+      youtube_height: ''
+      youtube_autoplay: true
+      youtube_mute: true
+      youtube_loop: false
+      youtube_controls: false
+      youtube_autohide: false
+      youtube_iv_load_policy: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 9
+    region: content
+hidden:
+  langcode: true

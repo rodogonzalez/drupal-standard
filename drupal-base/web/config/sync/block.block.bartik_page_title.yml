@@ -1,0 +1,33 @@
+uuid: 90b1393a-0d05-41a0-9b10-b962a36ad52b
+langcode: es
+status: true
+dependencies:
+  module:
+    - node
+  theme:
+    - bartik
+_core:
+  default_config_hash: 7rR9chwXvdM2H8OYMAYx9Zj3GGlPMrZp_M3ZA4thYTk
+id: bartik_page_title
+theme: bartik
+region: content
+weight: -8
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      aeropuertos: aeropuertos
+      destinos: destinos
+      divisiones_territoriales: divisiones_territoriales
+      paises: paises
+      renta_de_vehiculos: renta_de_vehiculos

@@ -1,0 +1,28 @@
+uuid: beb04db5-da8b-4f0f-92e6-11bb033a1474
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pais
+    - node.type.divisiones_territoriales
+    - node.type.paises
+id: node.divisiones_territoriales.field_pais
+field_name: field_pais
+entity_type: node
+bundle: divisiones_territoriales
+label: Pais
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      paises: paises
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,23 @@
+uuid: bd4d4f9b-80bc-4166-917a-bd16d34785ee
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.step_block
+    - field.storage.block_content.field_side_description_type
+  module:
+    - options
+id: block_content.step_block.field_side_description_type
+field_name: field_side_description_type
+entity_type: block_content
+bundle: step_block
+label: 'Side Description Type'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: text
+default_value_callback: ''
+settings: {  }
+field_type: list_string

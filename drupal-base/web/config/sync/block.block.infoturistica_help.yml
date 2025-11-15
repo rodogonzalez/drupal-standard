@@ -1,0 +1,22 @@
+uuid: beb73661-84f1-4d83-85dd-c9e34e512173
+langcode: es
+status: false
+dependencies:
+  module:
+    - help
+  theme:
+    - infoturistica
+_core:
+  default_config_hash: Tfd-Xz_k6nSkBC3D47orGtsryBxe0EN2ODHHdAWg4jw
+id: infoturistica_help
+theme: infoturistica
+region: content
+weight: -5
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

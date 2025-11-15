@@ -1,0 +1,23 @@
+uuid: a17deb5e-d9aa-46aa-be84-d9a6523ef67f
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_body
+    - node.type.paises
+  module:
+    - text
+id: node.paises.field_body
+field_name: field_body
+entity_type: node
+bundle: paises
+label: Descripcion
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

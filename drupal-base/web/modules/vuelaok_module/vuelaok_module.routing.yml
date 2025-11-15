@@ -1,0 +1,15 @@
+vuelaok_module.example:
+  path: '/vuelaok-module/example'
+  defaults:
+    _title: 'Example'
+    _controller: '\Drupal\vuelaok_module\Controller\VuelaokModuleController::build'
+  requirements:
+    _permission: 'access content'
+
+vuelaok_module.settings_form:
+  path: '/admin/config/system/vuelaok-module'
+  defaults:
+    _title: 'vuelaok_module settings'
+    _form: 'Drupal\vuelaok_module\Form\SettingsForm'
+  requirements:
+    _permission: 'administer vuelaok_module configuration'

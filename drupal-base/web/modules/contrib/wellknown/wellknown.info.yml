@@ -1,0 +1,11 @@
+name: Well-Known Paths
+type: module
+description: 'Allows administrators to define custom .well-known paths.'
+package: Custom
+core_version_requirement: ^10 || ^11
+configure: wellknown.settings_form
+
+# Information added by Drupal.org packaging script on 2024-11-15
+version: '1.0.0-alpha2'
+project: 'wellknown'
+datestamp: 1731688170

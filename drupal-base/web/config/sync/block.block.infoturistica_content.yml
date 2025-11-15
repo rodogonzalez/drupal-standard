@@ -1,0 +1,22 @@
+uuid: 4b9a80ab-d1ae-4c6e-9c8a-a58a47a0fbff
+langcode: es
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - infoturistica
+_core:
+  default_config_hash: 2vHzfX3GgYh9aqKmSF8ytur25YYLDseZJSn9dfsSoSM
+id: infoturistica_content
+theme: infoturistica
+region: content
+weight: -2
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

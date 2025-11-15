@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: l58O_yEXSo-SeJi19LXdzTU1tNJG3lmnIhCitRkM1tk
+langcode: en
+uuid: ce7b6b9a-e805-463c-b7d5-f1ef698a814a
+name: Dev
+mail: rodolfo.gonzalez@criticalmass.com
+slogan: ''
+page:
+  403: ''
+  404: ''
+  front: /node/34
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: en

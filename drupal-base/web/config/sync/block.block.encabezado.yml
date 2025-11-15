@@ -1,0 +1,25 @@
+uuid: 9aacdba1-3e2a-4aa8-8646-2b120fe929e7
+langcode: es
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:cba4473c-c0b9-4bf6-b0a9-927bef978792'
+  module:
+    - block_content
+  theme:
+    - claro
+id: encabezado
+theme: claro
+region: header
+weight: -7
+provider: null
+plugin: 'block_content:cba4473c-c0b9-4bf6-b0a9-927bef978792'
+settings:
+  id: 'block_content:cba4473c-c0b9-4bf6-b0a9-927bef978792'
+  label: Encabezado
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

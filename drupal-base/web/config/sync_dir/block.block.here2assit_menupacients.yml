@@ -1,0 +1,29 @@
+uuid: 8fcde411-37b9-43e5-a052-672845b3d117
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.menu-pacients
+  module:
+    - system
+  theme:
+    - here2assit
+id: here2assit_menupacients
+theme: here2assit
+region: primary_menu
+weight: -10
+provider: null
+plugin: 'system_menu_block:menu-pacients'
+settings:
+  id: 'system_menu_block:menu-pacients'
+  label: 'Menu Pacients'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/patients\r\n/patients/*"

@@ -1,0 +1,8 @@
+uuid: 5b8441db-6039-42ef-9128-15b8a48e797c
+langcode: en
+status: true
+dependencies: {  }
+id: column_box
+label: 'Column Box'
+revision: 0
+description: ''

@@ -1,0 +1,28 @@
+uuid: 9f084ef7-9614-4ba1-af6f-2f2c5c17fa56
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_aeropuertos
+    - node.type.aeropuertos
+    - node.type.divisiones_territoriales
+id: node.divisiones_territoriales.field_aeropuertos
+field_name: field_aeropuertos
+entity_type: node
+bundle: divisiones_territoriales
+label: Aeropuertos
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      aeropuertos: aeropuertos
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

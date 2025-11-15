@@ -1,0 +1,8 @@
+uuid: 738a9156-d652-4009-b2b4-2020b30a717e
+langcode: en
+status: true
+dependencies: {  }
+id: menu-footer-patients
+label: 'Menu Footer Patients'
+description: ''
+locked: false

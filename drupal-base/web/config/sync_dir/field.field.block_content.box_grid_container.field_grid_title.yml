@@ -1,0 +1,19 @@
+uuid: a38d7eef-ec5e-4534-8710-62bd500a49b0
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.box_grid_container
+    - field.storage.block_content.field_grid_title
+id: block_content.box_grid_container.field_grid_title
+field_name: field_grid_title
+entity_type: block_content
+bundle: box_grid_container
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

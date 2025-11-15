@@ -1,0 +1,52 @@
+uuid: a530b1a5-b2b1-40a9-b0e7-10a7066c1fcb
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.seguros.body
+    - field.field.node.seguros.field_link_aseguradora
+    - field.field.node.seguros.field_paises_con_cobertura
+    - node.type.seguros
+  module:
+    - link
+    - text
+    - user
+id: node.seguros.default
+targetEntityType: node
+bundle: seguros
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_link_aseguradora:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_paises_con_cobertura:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

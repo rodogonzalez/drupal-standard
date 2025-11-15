@@ -1,0 +1,22 @@
+uuid: 60a51db3-f7fa-4965-8da9-a7a258f52abb
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.divisiones_territoriales
+id: node.divisiones_territoriales.status
+field_name: status
+entity_type: node
+bundle: divisiones_territoriales
+label: Publicado
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Activado
+  off_label: Desactivado
+field_type: boolean

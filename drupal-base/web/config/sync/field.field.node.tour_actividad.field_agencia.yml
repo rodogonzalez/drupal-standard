@@ -1,0 +1,29 @@
+uuid: cc5ed7fe-621f-41cc-a821-d4f415e95977
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_agencia
+    - node.type.agencias
+    - node.type.tour_actividad
+id: node.tour_actividad.field_agencia
+field_name: field_agencia
+entity_type: node
+bundle: tour_actividad
+label: Agencia
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      agencias: agencias
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

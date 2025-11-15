@@ -1,0 +1,27 @@
+uuid: 24ce9b55-4f04-4f2f-9982-2deba7e99da2
+langcode: es
+status: true
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - system
+  theme:
+    - infoturistica
+_core:
+  default_config_hash: nzYS_XeFVrJTv1P_S53vqFv9ugy4N2Kn_23ciHaFW5I
+id: infoturistica_main_menu
+theme: infoturistica
+region: primary_menu
+weight: -6
+provider: null
+plugin: 'system_menu_block:main'
+settings:
+  id: 'system_menu_block:main'
+  label: 'Main navigation'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

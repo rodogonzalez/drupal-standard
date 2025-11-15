@@ -1,0 +1,8 @@
+uuid: 0a757c90-74fb-4671-ad08-fcc7ca9f8185
+langcode: en
+status: true
+dependencies: {  }
+id: block_view_1row_2row_3row
+label: 'Block View 1row-2row-3row'
+revision: 0
+description: "The Featured section will be pinned to the top of the page and display one article tagged as “Featured”. This is limited to 1 article at a time. A dashboard administrator/user should be able to select which article is designated as “Featured”\r\n\r\nA Category’s posts will display in this section. The Category title is dynamic and will display the assigned Category name. The 2 most recent posts in this category will display here. Note, since the articles are organized by category, “Category title” will not display in the snippet itself. CMS users should have full ability to add/edit/delete/reorder.\r\n\r\nA Category’s posts will display in this section. The Category title is dynamic and will display the assigned Category name. The 3 most recent posts in this category will display here. Note, since the articles are organized by category, “Category title” will not display in the snippet itself. CMS users should have full ability to add/edit/delete/reorder."

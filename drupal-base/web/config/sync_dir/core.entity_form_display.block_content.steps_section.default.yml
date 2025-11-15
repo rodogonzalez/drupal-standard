@@ -1,0 +1,39 @@
+uuid: 5a7bf1eb-c451-48a4-bba5-76312fe08b4d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.steps_section
+    - field.field.block_content.steps_section.field_steps
+  module:
+    - field_layout
+    - layout_discovery
+third_party_settings:
+  field_layout:
+    id: layout_onecol
+    settings:
+      label: ''
+id: block_content.steps_section.default
+targetEntityType: block_content
+bundle: steps_section
+mode: default
+content:
+  field_steps:
+    type: entity_reference_autocomplete
+    weight: 27
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

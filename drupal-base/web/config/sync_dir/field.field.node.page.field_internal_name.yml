@@ -1,0 +1,19 @@
+uuid: 917e4cab-0495-4892-abc8-156ed941415e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_internal_name
+    - node.type.page
+id: node.page.field_internal_name
+field_name: field_internal_name
+entity_type: node
+bundle: page
+label: 'Internal Name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

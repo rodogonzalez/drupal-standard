@@ -1,0 +1,23 @@
+uuid: 23d52765-daf6-485f-b366-3424861e7ed6
+langcode: en
+status: false
+dependencies:
+  module:
+    - node
+  theme:
+    - ohg_custom_module
+_core:
+  default_config_hash: 0gq3VPg-_UM69FCCWurLFIrrnIjC2HLKhwo9iQNtcUo
+id: ohg_custom_module_syndicate
+theme: ohg_custom_module
+region: footer
+weight: -4
+provider: null
+plugin: node_syndicate_block
+settings:
+  id: node_syndicate_block
+  label: 'RSS feed'
+  label_display: '0'
+  provider: node
+  block_count: 10
+visibility: {  }

@@ -1,0 +1,62 @@
+uuid: 944c9e52-a756-4a60-8f04-176e75d23219
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.divisiones_territoriales.field_actividades
+    - field.field.node.divisiones_territoriales.field_aeropuertos
+    - field.field.node.divisiones_territoriales.field_descripcion
+    - field.field.node.divisiones_territoriales.field_fotografias_region
+    - field.field.node.divisiones_territoriales.field_lugares_de_la_zona
+    - field.field.node.divisiones_territoriales.field_pais
+    - field.field.node.divisiones_territoriales.field_video_region
+    - node.type.divisiones_territoriales
+  module:
+    - image
+    - text
+    - user
+id: node.divisiones_territoriales.teaser
+targetEntityType: node
+bundle: divisiones_territoriales
+mode: teaser
+content:
+  field_descripcion:
+    type: text_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_fotografias_region:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_lugares_de_la_zona:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: teaser
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  field_actividades: true
+  field_aeropuertos: true
+  field_pais: true
+  field_video_region: true
+  langcode: true

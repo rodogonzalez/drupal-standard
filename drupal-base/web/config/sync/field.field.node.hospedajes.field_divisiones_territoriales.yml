@@ -1,0 +1,28 @@
+uuid: af1c26a0-4f4c-435f-b68d-1b5e3e0ed9d2
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_divisiones_territoriales
+    - node.type.divisiones_territoriales
+    - node.type.hospedajes
+id: node.hospedajes.field_divisiones_territoriales
+field_name: field_divisiones_territoriales
+entity_type: node
+bundle: hospedajes
+label: 'Division Territoriales'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      divisiones_territoriales: divisiones_territoriales
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,26 @@
+uuid: 7b020088-ca9f-4042-b564-62517f86dc6a
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_actividades
+    - node.type.divisiones_territoriales
+id: node.divisiones_territoriales.field_actividades
+field_name: field_actividades
+entity_type: node
+bundle: divisiones_territoriales
+label: Actividades
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles: {  }
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

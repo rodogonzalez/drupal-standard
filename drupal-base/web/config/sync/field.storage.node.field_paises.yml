@@ -1,0 +1,19 @@
+uuid: eaabe9f5-273a-4a96-9fba-aabcc9acacb6
+langcode: es
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_paises
+field_name: field_paises
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

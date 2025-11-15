@@ -1,0 +1,20 @@
+uuid: 8660d8d2-f11c-4f1c-a6e6-e3d5ebcd7c6c
+langcode: es
+status: true
+dependencies:
+  theme:
+    - zinble
+_core:
+  default_config_hash: SI4hqHXIMah-TvegzHXxXR7soeY64xwoDszCLib85gg
+id: zinble_local_actions
+theme: zinble
+region: content
+weight: -4
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

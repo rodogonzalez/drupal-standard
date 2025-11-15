@@ -1,0 +1,24 @@
+uuid: dc56c270-da04-4031-a8cd-fac37c1b233e
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.step_block
+    - field.storage.block_content.field_description
+    - filter.format.ckeditor
+  module:
+    - text
+id: block_content.step_block.field_description
+field_name: field_description
+entity_type: block_content
+bundle: step_block
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - ckeditor
+field_type: text_long

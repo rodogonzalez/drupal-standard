@@ -1,0 +1,21 @@
+uuid: 181f0ede-a67b-4b10-ae80-13c705c1d8e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_continuos_elements
+    - field.storage.block_content.field_row_style
+  module:
+    - options
+id: block_content.block_continuos_elements.field_row_style
+field_name: field_row_style
+entity_type: block_content
+bundle: block_continuos_elements
+label: 'Row Style'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

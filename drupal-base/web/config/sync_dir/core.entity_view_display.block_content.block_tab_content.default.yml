@@ -1,0 +1,22 @@
+uuid: 44ec84fb-b820-4e20-8cf2-858c4015bf94
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_tab_content
+    - field.field.block_content.block_tab_content.field_tabs
+id: block_content.block_tab_content.default
+targetEntityType: block_content
+bundle: block_tab_content
+mode: default
+content:
+  field_tabs:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: full
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

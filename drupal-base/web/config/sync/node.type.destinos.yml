@@ -1,0 +1,17 @@
+uuid: dbd03886-7cdc-421d-be7b-45e4775ca0fc
+langcode: es
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Destinos / Lugares'
+type: destinos
+description: 'Pueden ser destinos en algun departamento o provincia, por ejemplo Cahuita a Limon, Cancun a Quintana Roo, etc.'
+help: ''
+new_revision: false
+preview_mode: 0
+display_submitted: false

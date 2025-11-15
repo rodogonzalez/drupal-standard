@@ -1,0 +1,26 @@
+uuid: 995d494f-7c4c-47f5-a633-0ef38287ed52
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.custom_html_text
+    - field.storage.block_content.field_custom_content
+    - filter.format.ckeditor
+    - filter.format.plain_text
+  module:
+    - text
+id: block_content.custom_html_text.field_custom_content
+field_name: field_custom_content
+entity_type: block_content
+bundle: custom_html_text
+label: 'Custom Content'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - ckeditor
+    - plain_text
+field_type: text_long

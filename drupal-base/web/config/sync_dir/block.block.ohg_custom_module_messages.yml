@@ -1,0 +1,22 @@
+uuid: db250caf-1bd1-4bfc-b1eb-1ca21a948264
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ohg_custom_module
+_core:
+  default_config_hash: BZ5tpW7H8X4PVGRm3MImTIHd2tN0eF7zOtp4SpRYUA0
+id: ohg_custom_module_messages
+theme: ohg_custom_module
+region: content
+weight: -4
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

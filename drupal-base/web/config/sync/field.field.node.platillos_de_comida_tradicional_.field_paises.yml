@@ -1,0 +1,29 @@
+uuid: 7cc6ea0b-e803-4ee4-be22-ea2415218303
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_paises
+    - node.type.paises
+    - node.type.platillos_de_comida_tradicional_
+id: node.platillos_de_comida_tradicional_.field_paises
+field_name: field_paises
+entity_type: node
+bundle: platillos_de_comida_tradicional_
+label: Pais
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      paises: paises
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: paises
+field_type: entity_reference

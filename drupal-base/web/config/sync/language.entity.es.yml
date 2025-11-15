@@ -1,0 +1,9 @@
+uuid: 68714c0f-e105-417d-b118-50389203c828
+langcode: es
+status: true
+dependencies: {  }
+id: es
+label: Spanish
+direction: ltr
+weight: 0
+locked: false

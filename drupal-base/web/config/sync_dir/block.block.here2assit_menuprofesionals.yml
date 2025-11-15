@@ -1,0 +1,29 @@
+uuid: 7fef4886-6b29-458e-a3af-1043b9752282
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.menu-profesionals
+  module:
+    - system
+  theme:
+    - here2assit
+id: here2assit_menuprofesionals
+theme: here2assit
+region: primary_menu
+weight: -9
+provider: null
+plugin: 'system_menu_block:menu-profesionals'
+settings:
+  id: 'system_menu_block:menu-profesionals'
+  label: 'Menu Profesionals'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/hcp\r\n/hcp/*"

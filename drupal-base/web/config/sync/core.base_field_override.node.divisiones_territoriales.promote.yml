@@ -1,0 +1,22 @@
+uuid: 34381014-e440-4704-be42-e0343dd54ec6
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.divisiones_territoriales
+id: node.divisiones_territoriales.promote
+field_name: promote
+entity_type: node
+bundle: divisiones_territoriales
+label: 'Promocionado a la página principal'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Activado
+  off_label: Desactivado
+field_type: boolean

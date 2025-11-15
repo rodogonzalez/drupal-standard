@@ -1,0 +1,27 @@
+uuid: 10e23cf2-3c39-4bd8-a41d-bc1d57833050
+langcode: es
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - vuelaok
+_core:
+  default_config_hash: 8dQI3uWRw5J8dIcjqAy-8VkvnB1UhIPtaM1Z2AGrqqo
+id: vuelaok_page_title
+theme: vuelaok
+region: header
+weight: -7
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    context_mapping: {  }
+    pages: '<front>'

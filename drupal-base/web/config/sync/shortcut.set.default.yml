@@ -1,0 +1,8 @@
+uuid: 3fb4bd49-e892-489a-985b-511ad7a48539
+langcode: es
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: U5VlGjd_SfV0Qm_EfnaynOfc549cNscFAx48JfYoMRI
+id: default
+label: Máster

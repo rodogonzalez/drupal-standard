@@ -1,0 +1,22 @@
+uuid: 83c90a5d-2c5a-4ac0-99a3-605e3c22956a
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - here2assit
+_core:
+  default_config_hash: '-Ac3ISpIT0PQ-whzD7_dw0SdKi6dAbRFNWdSjOiVDqg'
+id: here2assit_messages
+theme: here2assit
+region: content
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

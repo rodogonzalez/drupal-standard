@@ -1,0 +1,28 @@
+uuid: 5ac1e94a-7c0e-4d19-9772-bb00901f41dd
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_divisiones_territoriales
+    - node.type.divisiones_territoriales
+    - node.type.paises
+id: node.paises.field_divisiones_territoriales
+field_name: field_divisiones_territoriales
+entity_type: node
+bundle: paises
+label: 'Divisiones Territoriales'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      divisiones_territoriales: divisiones_territoriales
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

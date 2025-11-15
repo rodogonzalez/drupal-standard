@@ -1,0 +1,27 @@
+uuid: 13bd9f21-205f-458d-9374-5f07dd455280
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.home_hero
+    - field.storage.block_content.field_middle_title_text
+    - filter.format.ckeditor
+  module:
+    - text
+id: block_content.home_hero.field_middle_title_text
+field_name: field_middle_title_text
+entity_type: block_content
+bundle: home_hero
+label: 'Middle Title Text'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: '<span class="red">Takeda Oncology</span>Here <span class="red">2</span>Assist'
+    format: ckeditor
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - ckeditor
+field_type: text

@@ -1,0 +1,105 @@
+<div class="container-fluid page_pais p-0">
+	<div class="page_pais_header background_{{ slug}} w-100 animated-element" {% if bg_header %} style="background-image:url('{{bg_header}}');" {% endif %}>
+
+		<span class="page_pais_header_hero_title align-text-bottom w-100 text-end">
+			<h1 class=" col-12 ">
+				<div class="row text-end">
+
+					<div class="col-3"><img src="{{content.field_bandera.0}}" style="width:100px;display:inline;"></div>
+					<div class="col-9 text-start">{{label.0}}</div>
+				</div>
+			</h1>
+		</span>
+	</div>
+</div>
+<div class="container mt-1 animated-element ">
+	<div class="row ">
+		<div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 ">
+			<div class="card mt-1 p-3">
+				<div class="row">
+					<div class="col-5">
+						<div class="mapa-pais w-100">{{content.field_mapa_en_el_mundo.0}}</div>
+					</div>
+					<div class="col-7 p-4">
+						<div class="row">
+							<div class="col-6 text-start">Idioma</div>
+							<div class="col-6 text-start">{{content.field_idioma.0}}</div>
+							<div class="col-6 text-start">Codigo de Pais</div>
+							<div class="col-6 text-start">{{content.field_codigo_telefono.0}}</div>
+							<div class="col-6 text-start">Moneda Oficial</div>
+							<div class="col-6 text-start">{{content.field_moneda.0}}</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+
+		</div>
+		<div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 ">
+			<div>
+				{{content.field_video_info}}
+			</div>
+
+
+		</div>
+	</div>
+
+</div>
+
+
+<div class="container animated-element ">
+	<div class="page_pais_descripcion">
+		{{content.field_politicas_covid19.0}}
+
+		{{content.field_body}}
+	</div>
+</div>
+<div class="container-fluid">
+	<div class="row m-0">
+		{% set right_side = false %}
+		{% for item in divisiones_territoriales %}
+
+      <div class="row clear p-0 page_pais_divisiones_territoriales m-0 animated-element " {% if (item.background_picture[0])%} style="background-image:url('{{item.background_picture[0]}}');" {% endif %} >
+        <div class="row m-0 {% if right_side %}  organice-align-left {% endif %} p-0 border-white page_pais_divisiones_territoriales_card_top">
+            <div class="col-12 col-sm-4  col-md-4  col-lg-4  col-xl-4  col-xxl-4  p-0">
+                <h1 class="  {% if right_side %}  text-start {% else %} text-end {% endif %}">
+                  <a href="{{item.link}}">{{ item.title[0]['value'] }}</a>
+                </h1>
+            </div>
+            <div class="col-12 col-sm-8  col-md-8  col-lg-8  col-xl-8  col-xxl-8    p-0">
+              <div class="page_pais_divisiones_territoriales_description  p-4 mt-4 padding-left-adjust">
+              {{item.field_descripcion[0]['value']  | striptags('<b>') | raw  }}
+              </div>
+            </div>
+
+        </div>
+        <div class="row m-0 p-0 page_pais_divisiones_territoriales_thumbs animated-element ">
+          {% set limite = 3 %}
+          {% set cursor = 1 %}
+          {% for pic_item in item.fotografias %}
+            {% if (cursor<=limite ) %}
+              <div class="col-4 p-0 border-white"><img class="w-100 h-100  animated-element " src="{{pic_item}}"></div>
+            {% endif %}
+            {% set cursor = cursor + 1 %}
+          {% endfor %}
+        </div>
+
+      </div>
+
+
+			{% set right_side = not right_side  %}
+		{% endfor %}
+	</div>
+  <div class="container">
+    <div class="row m-0 page_pais_aerolineas p-4 ">
+
+      {% for item in aerolineas %}
+        <div class="col-5 col-sm-5 col-md-2 col-lg-2 col-xl-2 col-xxl-2 m-3 card">
+
+          <img src="{{ item.logo }}" class="w-100 h-100 animated-element animate__backInLeft">
+
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>

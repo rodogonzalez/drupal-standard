@@ -1,0 +1,22 @@
+uuid: 2bf9a984-4c31-476d-8a19-d9e5365b3f63
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_requisitos_migratorios
+    - node.type.pais
+  module:
+    - text
+id: node.pais.field_requisitos_migratorios
+field_name: field_requisitos_migratorios
+entity_type: node
+bundle: pais
+label: 'Requisitos Migratorios'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

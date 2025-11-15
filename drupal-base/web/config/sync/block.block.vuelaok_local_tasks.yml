@@ -1,0 +1,22 @@
+uuid: 388b5b3c-6b39-4f14-89d8-21a34116d5cd
+langcode: es
+status: true
+dependencies:
+  theme:
+    - vuelaok
+_core:
+  default_config_hash: 78mSnixs5yBEb9cfZ-KqlbeK_rVZMzCQNu2_6GMYQD8
+id: vuelaok_local_tasks
+theme: vuelaok
+region: content
+weight: -7
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

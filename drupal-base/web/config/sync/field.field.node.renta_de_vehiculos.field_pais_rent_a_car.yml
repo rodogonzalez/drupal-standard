@@ -1,0 +1,29 @@
+uuid: baf33a69-53c1-4d34-91d7-777018e89c00
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pais_rent_a_car
+    - node.type.paises
+    - node.type.renta_de_vehiculos
+id: node.renta_de_vehiculos.field_pais_rent_a_car
+field_name: field_pais_rent_a_car
+entity_type: node
+bundle: renta_de_vehiculos
+label: Pais
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      paises: paises
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

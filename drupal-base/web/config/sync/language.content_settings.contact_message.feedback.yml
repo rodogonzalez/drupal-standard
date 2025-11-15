@@ -1,0 +1,11 @@
+uuid: 7869ac76-757e-4908-b9ee-891beac13781
+langcode: es
+status: true
+dependencies:
+  config:
+    - contact.form.feedback
+id: contact_message.feedback
+target_entity_type_id: contact_message
+target_bundle: feedback
+default_langcode: site_default
+language_alterable: false

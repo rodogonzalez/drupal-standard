@@ -1,0 +1,27 @@
+uuid: 32a39a21-c75c-4de5-a747-b354ee2965d5
+langcode: es
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - infoturistica
+_core:
+  default_config_hash: zxQEIgHTXR_BKbGi2EVQ7fhVofdLUrW5MX7yUss3MRI
+id: infoturistica_breadcrumbs
+theme: infoturistica
+region: primary_menu
+weight: -5
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    context_mapping: {  }
+    pages: '<front>'

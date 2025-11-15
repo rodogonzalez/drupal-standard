@@ -1,0 +1,18 @@
+uuid: 0076a5b1-76be-494a-b30e-30f0f3e6d24f
+langcode: es
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: Seguros
+type: seguros
+description: ''
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: true

@@ -1,0 +1,253 @@
+$title-h1-size: 0.75rem;
+$description-size: 12px;
+$title-h2-size: 0.75rem;
+$title-header: 2rem;
+$thumb_size: 15vh;
+$division_territorial_height: auto;
+.navbar-nav {
+  padding: 30px;
+}
+
+.mapa-pais{
+  img{
+    width:100%!important;
+  }
+}
+
+#block-super-info-views-block-lista-paises-block-1 {
+  padding: 25px;
+}
+
+@mixin clearfix() {
+  &::after {
+    display: block;
+    content: "";
+    clear: both;
+  }
+}
+// Usage as a mixin
+.clear {
+  @include clearfix;
+}
+
+.organice-align-left {
+  flex-direction: row-reverse !important;
+  .padding-left-adjust {
+    padding-left: 3rem !important;
+  }
+}
+.scrollable {
+  overflow-y: auto;
+}
+.border-white {
+  border: 1px solid #fff;
+}
+.div_expander {
+  display: block;
+  height: 300px;
+}
+
+.page {
+  &_ {
+    .field {
+      display: inline-block;
+
+      img {
+        height: 170px;
+        width: 200px;
+        object-fit:scale-down;
+      }
+    }
+  }
+  &_aerolineas{
+    .page_pais_teaser{
+      h4{display:none}
+    }
+
+  }
+  &_aerolinea{
+    &_card{
+      display:inline-block;
+    }
+  }
+  &_divisiones_territoriales {
+    &_fotografias {
+      .field {
+        display: inline-block;
+        img {
+          height: 300px;
+          width: 300px;
+          object-fit: cover;
+        }
+      }
+    }
+  }
+
+  &_front {
+    &_country {
+      h2 {
+        background-color: #000;
+        color: #fff;
+        text-transform: uppercase;
+        font-size: $title-h2-size;
+      }
+    }
+  }
+
+  &_image {
+    object-fit: scale-down;
+    height: auto;
+  }
+  &_flag {
+    object-fit: scale-down;
+    height: 120px;
+    width: 100%;
+    display: block;
+  }
+
+  &_provincias {
+  }
+
+  &_pais {
+    &_teaser {
+      .field {
+        display: inline-block;
+      }
+      .field--name-field-bandera {
+
+        padding: 0;
+        margin: 0;
+
+        img {
+          margin: 0;
+          object-fit: scale-down;
+          height: 70px;
+          width: 100px;
+        }
+      }
+    }
+
+    &_descripcion {
+      font-size: $description-size;
+    }
+    &_aerolineas {
+      img {
+        object-fit: scale-down;
+      }
+    }
+    &_divisiones_territoriales {
+      height: $division_territorial_height;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: top;
+      background-image: url("../static/images/country-background.png");
+      border-bottom: 3px solid #fff;
+      display: flex;
+      &_thumbs {
+        img {
+          height: $thumb_size;
+          border: 1px solid #fff;
+          object-fit: cover;
+        }
+      }
+
+      &_description {
+        font-size: $description-size;
+        //background-color: rgba(255,255,255,.8);
+        background-color: rgba(0, 0, 0, 0.75);
+        color: white;
+        min-height: 600px;
+      }
+
+      h1 {
+        font-size: $title-h1-size;
+        margin-top: 115px;
+        margin-left: 30px;
+        margin-right: 30px;
+        // max-height:100px;
+        a {
+          color: white;
+          text-transform: uppercase;
+          background-color: rgba(0, 0, 0, 1);
+          padding: 10px;
+          white-space: nowrap;
+        }
+      }
+    }
+    &_header {
+      display: block;
+      height: 600px;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-image: url("../static/images/country-background.png");
+
+      &_hero_title {
+        //position:relative;
+        padding-right: 20px;
+        padding-top: 200px;
+
+        h1 {
+          background-color: rgba(0, 0, 0, 0.5);
+          color: white;
+          padding: 10px;
+          position: relative;
+          top: 100px;
+          font-size: $title-header;
+        }
+      }
+    }
+  }
+}
+
+@include media-breakpoint-up(lg) {
+  $title-h1-size: 3rem;
+  $description-size: 24px;
+  $title-h2-size: 1.5rem;
+  $title-header: 4rem;
+  //$thumb_size:365px;
+  //$division_territorial_height:670px;
+
+  //$thumb_size:15vh!important;
+  //$division_territorial_height: cal(150vh) + $thumb_size;
+
+  .page {
+    &_image {
+    }
+    &_flag {
+    }
+    &_pais {
+      &_descripcion {
+        font-size: $description-size;
+      }
+      &_aerolineas {
+        img {
+          object-fit: scale-down;
+        }
+      }
+      &_divisiones_territoriales {
+        height: $division_territorial_height;
+
+        &_thumbs {
+          img {
+          }
+        }
+
+        &_description {
+          font-size: $description-size;
+        }
+
+        h1 {
+          font-size: $title-h1-size;
+        }
+      }
+      &_header {
+        &_hero_title {
+          h1 {
+            font-size: $title-header;
+          }
+        }
+      }
+    }
+  }
+}

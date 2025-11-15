@@ -1,0 +1,26 @@
+uuid: fd99ad36-e8a5-4793-b3a0-78cb9381cea2
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_single_tab
+    - field.storage.block_content.field_field_field_full_width_cus
+    - filter.format.ckeditor
+    - filter.format.plain_text
+  module:
+    - text
+id: block_content.block_single_tab.field_field_field_full_width_cus
+field_name: field_field_field_full_width_cus
+entity_type: block_content
+bundle: block_single_tab
+label: 'Tab Full Footer'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - ckeditor
+    - plain_text
+field_type: text_long

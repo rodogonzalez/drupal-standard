@@ -1,0 +1,22 @@
+uuid: 301fe83a-b5e4-4307-99d1-331007923d89
+langcode: es
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - vuelaok
+_core:
+  default_config_hash: BNLCA4Juw2CvhxJFsQsVfx3Dnt_vAggz-cQQUC9gjnQ
+id: vuelaok_messages
+theme: vuelaok
+region: content
+weight: -3
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

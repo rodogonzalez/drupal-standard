@@ -1,0 +1,37 @@
+uuid: 97b20539-93c1-4809-8168-1e6f1700fbdd
+langcode: es
+status: true
+dependencies:
+  config:
+    - views.view.lista_paises
+  module:
+    - node
+    - views
+  theme:
+    - bartik
+id: views_block__lista_paises_block_1
+theme: bartik
+region: footer_fifth
+weight: -8
+provider: null
+plugin: 'views_block:lista_paises-block_1'
+settings:
+  id: 'views_block:lista_paises-block_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      aerolineas: aerolineas
+      aeropuertos: aeropuertos
+      destinos: destinos
+      divisiones_territoriales: divisiones_territoriales
+      page: page
+      paises: paises

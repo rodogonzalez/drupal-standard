@@ -1,0 +1,29 @@
+uuid: c29b4f5f-c058-45e0-adef-95eb8ba67b0a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.step_block
+    - block_content.type.steps_section
+    - field.storage.block_content.field_steps
+id: block_content.steps_section.field_steps
+field_name: field_steps
+entity_type: block_content
+bundle: steps_section
+label: Steps
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      step_block: step_block
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

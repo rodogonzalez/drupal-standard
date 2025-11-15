@@ -1,0 +1,21 @@
+uuid: 4008104b-7d08-4399-8ba4-6f3384bee46d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.box_grid_container
+    - field.storage.block_content.field_card_style
+  module:
+    - options
+id: block_content.box_grid_container.field_card_style
+field_name: field_card_style
+entity_type: block_content
+bundle: box_grid_container
+label: 'Card Style'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

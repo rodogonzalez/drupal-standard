@@ -1,0 +1,22 @@
+uuid: 65a4f19a-7fc2-4560-890c-f06a18f32707
+langcode: es
+status: true
+dependencies:
+  theme:
+    - infoturistica
+_core:
+  default_config_hash: 78mSnixs5yBEb9cfZ-KqlbeK_rVZMzCQNu2_6GMYQD8
+id: infoturistica_local_tasks
+theme: infoturistica
+region: content
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

@@ -1,0 +1,38 @@
+uuid: 76633bfc-6d4e-466d-8421-1b912c7b4e06
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_mapa_en_el_mundo
+    - node.type.paises
+  module:
+    - image
+id: node.paises.field_mapa_en_el_mundo
+field_name: field_mapa_en_el_mundo
+entity_type: node
+bundle: paises
+label: Mapa
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'png gif jpg jpeg'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: false
+  alt_field_required: true
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

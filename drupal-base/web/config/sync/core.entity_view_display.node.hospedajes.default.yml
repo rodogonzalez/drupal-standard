@@ -1,0 +1,60 @@
+uuid: c6f49737-dead-4bcd-8be2-3a58193f6724
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.hospedajes.body
+    - field.field.node.hospedajes.field_divisiones_territoriales
+    - field.field.node.hospedajes.field_fotografias
+    - field.field.node.hospedajes.field_pais
+    - node.type.hospedajes
+  module:
+    - image
+    - text
+    - user
+id: node.hospedajes.default
+targetEntityType: node
+bundle: hospedajes
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_divisiones_territoriales:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_fotografias:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_pais:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

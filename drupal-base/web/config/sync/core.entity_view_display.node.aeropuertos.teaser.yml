@@ -1,0 +1,39 @@
+uuid: 16bc0f6c-7c0c-4146-8644-1dc598b30e37
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.aeropuertos.body
+    - field.field.node.aeropuertos.field_aerolineas_con_vuelos
+    - field.field.node.aeropuertos.field_codigo_pais_aeropuerto
+    - field.field.node.aeropuertos.field_divisiones_territoriales
+    - field.field.node.aeropuertos.field_pais
+    - node.type.aeropuertos
+  module:
+    - text
+    - user
+id: node.aeropuertos.teaser
+targetEntityType: node
+bundle: aeropuertos
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_aerolineas_con_vuelos: true
+  field_codigo_pais_aeropuerto: true
+  field_divisiones_territoriales: true
+  field_pais: true
+  langcode: true

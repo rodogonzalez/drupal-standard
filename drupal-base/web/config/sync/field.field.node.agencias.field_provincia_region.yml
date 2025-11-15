@@ -1,0 +1,29 @@
+uuid: 21d81349-2299-46bf-ab3c-a646c0e18a6a
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_provincia_region
+    - node.type.agencias
+    - node.type.divisiones_territoriales
+id: node.agencias.field_provincia_region
+field_name: field_provincia_region
+entity_type: node
+bundle: agencias
+label: Provincia/Region
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      divisiones_territoriales: divisiones_territoriales
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

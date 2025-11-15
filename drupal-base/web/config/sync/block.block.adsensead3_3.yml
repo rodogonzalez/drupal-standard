@@ -1,0 +1,25 @@
+uuid: 6d55274a-dfc7-42dd-8726-ba49b0f765bc
+langcode: es
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:22caa28b-01f3-487f-aec5-d37b2e17bfbd'
+  module:
+    - block_content
+  theme:
+    - olivero
+id: adsensead3_3
+theme: olivero
+region: sidebar
+weight: -7
+provider: null
+plugin: 'block_content:22caa28b-01f3-487f-aec5-d37b2e17bfbd'
+settings:
+  id: 'block_content:22caa28b-01f3-487f-aec5-d37b2e17bfbd'
+  label: adsense-ad3
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

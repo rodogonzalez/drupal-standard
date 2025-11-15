@@ -1,0 +1,29 @@
+uuid: 9d6bce6d-97b9-41ea-8500-4cc0f4707888
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_view_1row_2row_3row
+    - field.storage.block_content.field_third_row_featured
+    - node.type.page
+id: block_content.block_view_1row_2row_3row.field_third_row_featured
+field_name: field_third_row_featured
+entity_type: block_content
+bundle: block_view_1row_2row_3row
+label: 'Third Row Featured'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      page: page
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

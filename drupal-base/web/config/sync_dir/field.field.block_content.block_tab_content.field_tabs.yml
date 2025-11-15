@@ -1,0 +1,29 @@
+uuid: 30fd2e51-ced2-4371-ac96-3e6d6424277f
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_single_tab
+    - block_content.type.block_tab_content
+    - field.storage.block_content.field_tabs
+id: block_content.block_tab_content.field_tabs
+field_name: field_tabs
+entity_type: block_content
+bundle: block_tab_content
+label: Tabs
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      block_single_tab: block_single_tab
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

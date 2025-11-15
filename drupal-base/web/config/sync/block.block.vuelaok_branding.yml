@@ -1,0 +1,25 @@
+uuid: 00c5b6f6-434b-414d-81c9-2be5982bed98
+langcode: es
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - vuelaok
+_core:
+  default_config_hash: 4YQsfYdL4bPxRlUquciZAjqvDwYnC1830MmECbL-anc
+id: vuelaok_branding
+theme: vuelaok
+region: header
+weight: -7
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: true
+  use_site_name: false
+  use_site_slogan: false
+visibility: {  }

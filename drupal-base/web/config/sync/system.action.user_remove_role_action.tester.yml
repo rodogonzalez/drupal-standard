@@ -1,0 +1,14 @@
+uuid: be8ce624-e5f6-45c7-98ce-36e14a1916cd
+langcode: es
+status: true
+dependencies:
+  config:
+    - user.role.tester
+  module:
+    - user
+id: user_remove_role_action.tester
+label: 'Elimina el rol tester al(los) usuario(s) seleccionado(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: tester

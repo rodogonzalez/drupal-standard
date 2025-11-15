@@ -1,0 +1,38 @@
+uuid: 399ddf3f-44aa-4dcc-a1a6-2192b08936fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.step_block
+    - field.storage.block_content.field_side_image_description
+  module:
+    - image
+id: block_content.step_block.field_side_image_description
+field_name: field_side_image_description
+entity_type: block_content
+bundle: step_block
+label: 'Side Image Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'png gif jpg jpeg'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: false
+  alt_field_required: true
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

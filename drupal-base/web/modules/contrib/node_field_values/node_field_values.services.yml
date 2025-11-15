@@ -1,0 +1,5 @@
+services:
+  node_field_values.field_values:
+    class: Drupal\node_field_values\Service\NodeFieldValues
+    arguments:
+      ["@entity_type.manager"]

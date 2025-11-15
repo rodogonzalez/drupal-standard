@@ -1,0 +1,24 @@
+uuid: 04ce0431-ff43-4caa-be72-b5c24a9574ec
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.step_block
+    - field.storage.block_content.field_text_side_description
+    - filter.format.ckeditor
+  module:
+    - text
+id: block_content.step_block.field_text_side_description
+field_name: field_text_side_description
+entity_type: block_content
+bundle: step_block
+label: 'Text Side Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - ckeditor
+field_type: text_long

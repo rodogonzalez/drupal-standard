@@ -1,0 +1,23 @@
+uuid: 5d7893ad-62eb-4da3-8173-0a3911b79aa5
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.agencias
+  module:
+    - text
+id: node.agencias.body
+field_name: body
+entity_type: node
+bundle: agencias
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

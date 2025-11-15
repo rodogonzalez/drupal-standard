@@ -1,0 +1,35 @@
+uuid: f120698f-7164-4664-a8f2-f8f9dcb1e543
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.seguros.body
+    - field.field.node.seguros.field_link_aseguradora
+    - field.field.node.seguros.field_paises_con_cobertura
+    - node.type.seguros
+  module:
+    - text
+    - user
+id: node.seguros.teaser
+targetEntityType: node
+bundle: seguros
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_link_aseguradora: true
+  field_paises_con_cobertura: true
+  langcode: true

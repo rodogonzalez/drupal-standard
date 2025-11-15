@@ -1,0 +1,27 @@
+uuid: f1dcfae2-08af-4f8a-9d42-9b9694d88198
+langcode: es
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - infoturistica
+_core:
+  default_config_hash: 8dQI3uWRw5J8dIcjqAy-8VkvnB1UhIPtaM1Z2AGrqqo
+id: infoturistica_page_title
+theme: infoturistica
+region: header
+weight: -7
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    context_mapping: {  }
+    pages: '<front>'

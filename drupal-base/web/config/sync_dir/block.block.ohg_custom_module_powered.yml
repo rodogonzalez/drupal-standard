@@ -1,0 +1,22 @@
+uuid: 90186edd-ac12-4b81-bc2c-c4acf68cfb70
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ohg_custom_module
+_core:
+  default_config_hash: eYL19CLDyinGTWYQfBD1DswWzglEotE_kHnHx3AxTXM
+id: ohg_custom_module_powered
+theme: ohg_custom_module
+region: footer
+weight: -5
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Copyrights 2024'
+  label_display: '0'
+  provider: system
+visibility: {  }

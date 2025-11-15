@@ -1,0 +1,55 @@
+uuid: 240a9882-a863-4a13-9a40-e35ae37d366c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_continuos_elements
+    - field.field.block_content.block_continuos_elements.field_block_continuos_title
+    - field.field.block_content.block_continuos_elements.field_elements
+    - field.field.block_content.block_continuos_elements.field_row_style
+  module:
+    - field_layout
+    - layout_discovery
+third_party_settings:
+  field_layout:
+    id: layout_onecol
+    settings:
+      label: ''
+id: block_content.block_continuos_elements.default
+targetEntityType: block_content
+bundle: block_continuos_elements
+mode: default
+content:
+  field_block_continuos_title:
+    type: string_textfield
+    weight: 26
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_elements:
+    type: entity_reference_autocomplete
+    weight: 27
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_row_style:
+    type: options_select
+    weight: 28
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

@@ -1,0 +1,8 @@
+uuid: f38891c8-deb5-4223-b3d9-264e576374d6
+langcode: en
+status: true
+dependencies: {  }
+id: box_grid_container
+label: 'Box Grid Container'
+revision: 0
+description: 'This block is to build a typical list of boxes sorted in rows with 4 columns max'

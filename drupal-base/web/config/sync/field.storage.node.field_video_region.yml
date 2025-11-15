@@ -1,0 +1,19 @@
+uuid: 9287f364-bf82-4670-9065-e7a78261e07c
+langcode: es
+status: true
+dependencies:
+  module:
+    - node
+    - youtube
+id: node.field_video_region
+field_name: field_video_region
+entity_type: node
+type: youtube
+settings: {  }
+module: youtube
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

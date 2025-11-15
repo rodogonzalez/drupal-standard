@@ -1,0 +1,23 @@
+uuid: 87b01b0d-c9a6-4cf3-adff-7a2a14ac0522
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.renta_de_vehiculos
+  module:
+    - text
+id: node.renta_de_vehiculos.body
+field_name: body
+entity_type: node
+bundle: renta_de_vehiculos
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

@@ -1,0 +1,490 @@
+<?php
+
+declare(strict_types=1);
+
+use Drupal\block\Entity\Block;
+use Drupal\node\Entity\Node;
+use Drupal\views\Views;
+
+/**
+ * @file
+ * Functions to support theming in the SASS Starterkit subtheme.
+ */
+
+use Drupal\Core\Form\FormStateInterface;
+
+function convert_url( $path )
+{
+
+  return str_replace("public://", "/sites/default/files/", $path);
+  //return str_replace("public://", "https://www.vuelaok.com/sites/vuelaok.com/files/", $path);
+}
+
+function SlugPage( $str, $delimiter = '-' )
+{
+  $slug = strtolower(trim(preg_replace('/[\s-]+/', $delimiter, preg_replace('/[^A-Za-z0-9-]+/', $delimiter, preg_replace('/[&]/', 'and', preg_replace('/[\']/', '', iconv('UTF-8', 'ASCII//TRANSLIT', $str))))), $delimiter));
+  return $slug;
+}
+
+/**
+ * Implements hook_form_system_theme_settings_alter() for settings form.
+ *
+ * Replace Barrio setting options with subtheme ones.
+ *
+ * Example on how to alter theme settings form
+ */
+function super_info_form_system_theme_settings_alter( &$form, FormStateInterface $form_state )
+{
+  $form['components']['navbar']['bootstrap_barrio_navbar_top_background']['#options'] = [
+    'bg-primary'     => t('Primary'),
+    'bg-secondary'   => t('Secondary'),
+    'bg-light'       => t('Light'),
+    'bg-dark'        => t('Dark'),
+    'bg-white'       => t('White'),
+    'bg-transparent' => t('Transparent'),
+  ];
+  $form['components']['navbar']['bootstrap_barrio_navbar_background']['#options']     = [
+    'bg-primary'     => t('Primary'),
+    'bg-secondary'   => t('Secondary'),
+    'bg-light'       => t('Light'),
+    'bg-dark'        => t('Dark'),
+    'bg-white'       => t('White'),
+    'bg-transparent' => t('Transparent'),
+  ];
+}
+
+/**
+ * @file
+ * Functions to support theming in the  theme.
+ */
+
+/**
+ * Implements hook_preprocess_HOOK() for html.html.twig.
+ */
+function super_info_preprocess_html( array &$variables ): void
+{
+  /* this logic is to place the social network information details when it is shared */
+  if ($node = \Drupal::request()->attributes->get('node')) {
+    $this_node                         = Node::load($node->id());
+    $variables['social_media_title']   = $this_node->title->getValue()[0]['value'];
+    $variables['social_media_picture'] = '';
+
+    switch ($node->bundle()) {
+      case 'articulo_pais':
+      case 'articulos_noticias':
+        $variables['social_media_descripcion'] = strip_tags($this_node->body->getValue()[0]['value']);
+
+        $value_pic = $this_node->field_imagen_relacionada->getValue();
+
+        if (!is_null($value_pic) && count($value_pic) > 0) {
+          $file_id = $this_node->field_imagen_relacionada->getValue()[0]['target_id'];
+
+          $file                              = \Drupal\file\Entity\File::load($file_id);
+          $image_url                         = \Drupal::service('file_url_generator')->generateAbsoluteString($file->getFileUri());
+          $variables['social_media_picture'] = $image_url;
+        }
+
+        break;
+      case 'paises':
+        if (count($this_node->field_body->getValue()))
+          $variables['social_media_descripcion'] = strip_tags($this_node->field_body->getValue()[0]['value']);
+
+        //$value_pic = $this_node->field_background_country->getValue();
+        $picture = "";
+
+        if (!is_null($node->field_background_country)) {
+          $bg_data = $node->field_background_country->getValue();
+          if (isset($bg_data[0])) {
+            $file = \Drupal\file\Entity\File::load($bg_data[0]['target_id']);
+
+            if (!is_null($file)) {
+              $picture = convert_url($file->getFileUri());
+            }
+
+
+          }
+        }
+
+        $variables['social_media_picture'] = $picture;
+
+        break;
+      case 'divisiones_territoriales':
+        // dd($this_node);
+        $variables['social_media_descripcion'] = strip_tags($this_node->field_descripcion->getValue()[0]['value']);
+
+        $value_pic = $this_node->field_fotografias_region->getValue();
+
+        if (!is_null($value_pic) && count($value_pic) > 0) {
+          $file_id = $this_node->field_fotografias_region->getValue()[0]['target_id'];
+
+          $file                              = \Drupal\file\Entity\File::load($file_id);
+          $image_url                         = \Drupal::service('file_url_generator')->generateAbsoluteString($file->getFileUri());
+          $variables['social_media_picture'] = $image_url;
+        }
+
+        break;
+
+      case 'destinos':
+        if (count($this_node->body->getValue()))
+          $variables['social_media_descripcion'] = strip_tags($this_node->body->getValue()[0]['value']);
+
+        $value_pic = $this_node->field_destinos_fotografias->getValue();
+
+        if (!is_null($value_pic) && count($value_pic) > 0) {
+          $file_id = $this_node->field_destinos_fotografias->getValue()[0]['target_id'];
+
+          $file                              = \Drupal\file\Entity\File::load($file_id);
+          $image_url                         = \Drupal::service('file_url_generator')->generateAbsoluteString($file->getFileUri());
+          $variables['social_media_picture'] = $image_url;
+        }
+
+        break;
+      case 'aerolineas':
+        if (count($this_node->body->getValue()))
+          $variables['social_media_descripcion'] = strip_tags($this_node->body->getValue()[0]['value']);
+
+        $value_pic = $this_node->field_logo_aerolinea->getValue();
+
+        if (!is_null($value_pic) && count($value_pic) > 0) {
+          $file_id = $this_node->field_logo_aerolinea->getValue()[0]['target_id'];
+
+          $file                              = \Drupal\file\Entity\File::load($file_id);
+          $image_url                         = \Drupal::service('file_url_generator')->generateAbsoluteString($file->getFileUri());
+          $variables['social_media_picture'] = $image_url;
+        }
+    }
+  }
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for page.html.twig.
+ */
+function super_info_preprocess_page( array &$variables ): void
+{
+  if ($variables['is_front']) {
+    $variables['paises'] = "HOLAxxxxxxxxxxxxxxxxxx :) ";
+
+    $query = \Drupal::entityQuery('node')
+      ->accessCheck(TRUE)
+      ->condition('type', 'paises');
+
+    $entity_ids    = $query->execute();
+    $paises        = \Drupal::entityTypeManager()->getStorage('node')->loadMultiple($entity_ids);
+    //dd($paises,$entity_ids );
+    //$result_return = [];
+    $array_paises  = [];
+
+    foreach ($paises as $nodo) {
+
+      $nodo_array = $nodo->toArray();
+
+      $pictures = [];
+
+      foreach ($nodo->field_bandera as $picture) {
+        //dd($picture->getValue());
+        $pic_data = $picture->getValue();
+        $file     = \Drupal\file\Entity\File::load($pic_data['target_id']);
+
+        if (!is_null($file)) {
+          $picture    = convert_url($file->getFileUri());
+          $pictures[] = $picture;
+        }
+      }
+
+      $nodo_array['link']    = $nodo->toUrl()->toString();
+      $nodo_array['bandera'] = $pictures[0];
+
+      //$nodo['background_picture'] =      $imagen_fondo;
+      $array_paises[] = $nodo_array;
+    }
+//dd($array_paises);
+    $variables['paises'] = $array_paises;
+
+
+  }
+
+  if ($node = \Drupal::request()->attributes->get('node')) {
+    $this_node        = Node::load($node->id());
+    $variables['nid'] = $node->id();
+    $pais_id          = 0;
+    $nombre_pais      = '';
+    $facebook_thumb   = '';
+
+    switch ($node->bundle()) {
+      case 'articulos_noticias':
+        $facebook_thumb = '';
+        break;
+
+      case 'paises':
+        $pais_id = $node->id();
+        $node_details = Node::load($node->id());
+        $nombre_pais = $node_details->title->getValue()[0]['value'];
+        break;
+
+      case 'divisiones_territoriales':
+        $node_details = Node::load($node->id());
+        $nombre_pais = $node_details->title->getValue()[0]['value'];
+
+        break;
+      case 'aerolineas':
+        $node_details = Node::load($node->id());
+        $nombre_pais = $node_details->title->getValue()[0]['value'];
+    }
+
+    $view = Views::getView('view_noticias_pais');
+    $view->initDisplay();
+    $view->initHandlers();
+    $view->setExposedInput([
+      'field_pais_asociado_target_id'       => $pais_id,
+      'field_paises_relacionados_target_id' => $pais_id,
+      'body_value'                          => $nombre_pais
+    ]);
+    //dd($pais_id,$nombre_pais);
+
+    $view->execute();
+    if ($view->total_rows > 0) {
+      $variables['noticias_relevantes'] = $view->buildRenderable('block_1', ['field_pais_asociado_target_id' => $variables['node']->id()]);
+    }
+  } else {
+    $view = Views::getView('view_noticias_pais');
+    $view->initDisplay();
+    $view->initHandlers();
+
+
+
+    $view->execute();
+    if ($view->total_rows > 0) {
+      $variables['noticias_relevantes'] = $view->buildRenderable('block_1');
+    }
+
+    // $facebook_thumb = "https://vuelaok.com/sites/vuelaok.com/files/2022-06/aab511d8-city-30707-1670d973889.jpg";
+  }
+}
+
+function prepare_country( $_country )
+{
+
+
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for node.html.twig.
+ */
+function super_info_preprocess_node( array &$variables ): void
+{
+
+  if ($variables['teaser'])
+    return;
+
+
+  $node = \Drupal::request()->attributes->get('node');
+  if (!is_null($node))
+    $variables['slug'] = SlugPage($node->title->value);
+
+  if ($variables['node']->bundle() == 'divisiones_territoriales') {
+    $view = Views::getView('destinos_por_division_territorial');
+    $view->initDisplay();
+    $view->initHandlers();
+    $view->setExposedInput([
+      'division_id' => $variables['node']->id()
+    ]);
+    $view->execute();
+    $variables['destinos_por_division_territorial'] = $view->buildRenderable('block_1', ['division_id' => $variables['node']->id()]);
+  }
+
+  if ($variables['node']->bundle() == 'destinos') {
+    $view = Views::getView('agencias_por_destino');
+    $view->initDisplay();
+    $view->initHandlers();
+    $view->setExposedInput([
+      'destino_id' => $variables['node']->id()
+    ]);
+    $view->execute();
+    $variables['agencias_por_destino'] = $view->buildRenderable('block_1', ['division_id' => $variables['node']->id()]);
+  }
+
+  if ($variables['node']->bundle() == 'agencias') {
+    $view = Views::getView('actividades_por_agencia');
+    $view->initDisplay();
+    $view->initHandlers();
+    $view->setExposedInput([
+      'agencia_id' => $variables['node']->id()
+    ]);
+    $view->execute();
+    $variables['actividades_por_agencia'] = $view->buildRenderable('block_1', ['agencia_id' => $variables['node']->id()]);
+  }
+
+  if ($variables['node']->bundle() == 'paises') {
+
+    $node        = Node::load($variables['node']->id());
+    $pais_id     = $node->id();
+    $nombre_pais = $node->title->getValue()[0]['value'];
+
+    if (!is_null($node->field_background_country)) {
+      $bg_data = $node->field_background_country->getValue();
+      if (isset($bg_data[0])) {
+        $file = \Drupal\file\Entity\File::load($bg_data[0]['target_id']);
+
+        if (!is_null($file)) {
+          $picture = convert_url($file->getFileUri());
+        }
+
+        $variables['bg_header'] = $picture;
+      }
+    }
+
+    $query = \Drupal::entityQuery('node')
+      ->accessCheck(TRUE)
+      ->condition('type', 'aerolineas')
+      ->condition('field_paises', $variables['node']->id(), 'IN');
+
+    $nids = $query->execute();
+
+    $aerolineas = \Drupal::entityTypeManager()->getStorage('node')->loadMultiple($nids);
+
+
+    $array_aerolineas = [];
+    foreach ($aerolineas as $nodo) {
+
+      $nodo_array = $nodo->toArray();
+      $pictures   = [];
+      foreach ($nodo->field_logo_aerolinea as $picture) {
+        //dd($picture->getValue());
+        $pic_data = $picture->getValue();
+        $file     = \Drupal\file\Entity\File::load($pic_data['target_id']);
+
+        if (!is_null($file)) {
+          $picture    = convert_url($file->getFileUri());
+          $pictures[] = $picture;
+        }
+      }
+      /*
+
+      $imagen_fondo =[];
+
+      foreach ($nodo_division->field_imagen_fondo as $picture) {
+        //dd($picture->getValue());
+        $pic_data = $picture->getValue();
+        $file     = \Drupal\file\Entity\File::load($pic_data['target_id']);
+
+        if (!is_null($file)) {
+          $picture    = convert_url($file->getFileUri());
+          $imagen_fondo[] = $picture;
+        }
+
+      }*/
+
+      $nodo_array['link'] = $nodo->toUrl()->toString();
+      $nodo_array['logo'] = $pictures[0];
+      //$nodo['background_picture'] =      $imagen_fondo;
+      $array_aerolineas[] = $nodo_array;
+    }
+    //dd($array_aerolineas);
+    $variables['aerolineas'] = $array_aerolineas;
+
+
+
+    /*
+    $view = Views::getView('aerolineas');
+    $view->initDisplay();
+    $view->initHandlers();
+    $view->setExposedInput([
+      'pais_id' => $variables['node']->id()
+    ]);
+    $view->execute();
+    $variables['vista_aerolineas'] = $view->buildRenderable('block_1', ['pais_id' => $variables['node']->id()]);
+*/
+
+    /*
+    $view = Views::getView('divisiones_territoriales');
+    $view->initDisplay();
+    $view->initHandlers();
+    $view->setExposedInput([
+      'pais_id' => $variables['node']->id()
+    ]);
+    $view->execute();
+    $variables['divisiones_territoriales'] = $view->buildRenderable('block_1', ['pais_id' => $variables['node']->id()]);
+*/
+
+    $query = \Drupal::entityQuery('node')
+      ->accessCheck(TRUE)
+      ->condition('type', 'divisiones_territoriales')
+      ->condition('field_pais', $variables['node']->id());
+    $nids  = $query->execute();
+
+    $divisiones_territoriales = \Drupal::entityTypeManager()->getStorage('node')->loadMultiple($nids);
+    $array_divisiones         = [];
+    foreach ($divisiones_territoriales as $nodo_division) {
+
+      $nodo     = $nodo_division->toArray();
+      $pictures = [];
+      foreach ($nodo_division->field_fotografias_region as $picture) {
+        //dd($picture->getValue());
+        $pic_data = $picture->getValue();
+        $file     = \Drupal\file\Entity\File::load($pic_data['target_id']);
+
+        if (!is_null($file)) {
+          $picture    = convert_url($file->getFileUri());
+          $pictures[] = $picture;
+        }
+      }
+      $imagen_fondo = [];
+
+      foreach ($nodo_division->field_imagen_fondo as $picture) {
+        //dd($picture->getValue());
+        $pic_data = $picture->getValue();
+        $file     = \Drupal\file\Entity\File::load($pic_data['target_id']);
+
+        if (!is_null($file)) {
+          $picture        = convert_url($file->getFileUri());
+          $imagen_fondo[] = $picture;
+        }
+      }
+
+      $nodo['link']               = $nodo_division->toUrl()->toString();
+      $nodo['fotografias']        = $pictures;
+      $nodo['background_picture'] = $imagen_fondo;
+      $array_divisiones[]         = $nodo;
+    }
+
+
+    $variables['divisiones_territoriales'] = $array_divisiones;
+
+    $view = Views::getView('agencias_por_pais');
+    $view->initDisplay();
+    $view->initHandlers();
+    $view->setExposedInput([
+      'pais_id' => $variables['node']->id()
+    ]);
+    $view->execute();
+    $variables['agencias_por_pais'] = $view->buildRenderable('block_1', ['pais_id' => $variables['node']->id()]);
+
+    $view = Views::getView('aeropuertos');
+    $view->initDisplay();
+    $view->initHandlers();
+    $view->setExposedInput([
+      'pais_id' => $variables['node']->id()
+    ]);
+    $view->execute();
+    $variables['aeropuertos_por_pais'] = $view->buildRenderable('block_1', ['pais_id' => $variables['node']->id()]);
+    /*
+            $view = Views::getView('view_noticias_pais');
+            $view->initDisplay();
+            $view->initHandlers();
+            $view->setExposedInput([
+                'field_pais_asociado_target_id'       => $pais_id,
+                'field_paises_relacionados_target_id' => $pais_id,
+                'body_value'                          => $nombre_pais
+            ]);
+
+
+            $view->execute();
+            //
+            if ($view->total_rows > 0) {
+
+                $variables['noticias_relevantes'] = $view->buildRenderable('Block', ['field_pais_asociado_target_id' => $variables['node']->id()]);
+                //dd($pais_id,$nombre_pais,$view->total_rows,$variables['noticias_relevantes'] );
+            }
+    */
+  }
+}

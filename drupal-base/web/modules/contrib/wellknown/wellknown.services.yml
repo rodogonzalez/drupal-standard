@@ -1,0 +1,5 @@
+services:
+  wellknown.route_subscriber:
+    class: Drupal\wellknown\Routing\WellKnownRouteSubscriber
+    tags:
+      - { name: event_subscriber }

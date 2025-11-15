@@ -1,0 +1,22 @@
+uuid: a3e4997c-de5d-4bdd-aa36-d46fe4566517
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.aerolineas
+id: node.aerolineas.promote
+field_name: promote
+entity_type: node
+bundle: aerolineas
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

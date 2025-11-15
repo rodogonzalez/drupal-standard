@@ -1,0 +1,60 @@
+uuid: 4149b942-310c-473c-add7-354c279fea25
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.aerolineas.body
+    - field.field.node.aerolineas.field_link_aerolinea
+    - field.field.node.aerolineas.field_logo_aerolinea
+    - field.field.node.aerolineas.field_paises
+    - node.type.aerolineas
+  module:
+    - image
+    - link
+    - user
+id: node.aerolineas.teaser
+targetEntityType: node
+bundle: aerolineas
+mode: teaser
+content:
+  field_link_aerolinea:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_logo_aerolinea:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_paises:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: teaser
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  body: true
+  langcode: true

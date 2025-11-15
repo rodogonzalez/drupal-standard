@@ -1,0 +1,25 @@
+uuid: a8c48d16-3add-4541-8840-d32087e0c988
+langcode: es
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:28d6c5a2-9c6a-420b-94ce-75f8d4421596'
+  module:
+    - block_content
+  theme:
+    - olivero
+id: adsenseads1_4
+theme: olivero
+region: footer_top
+weight: -8
+provider: null
+plugin: 'block_content:28d6c5a2-9c6a-420b-94ce-75f8d4421596'
+settings:
+  id: 'block_content:28d6c5a2-9c6a-420b-94ce-75f8d4421596'
+  label: adsense-ads1
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

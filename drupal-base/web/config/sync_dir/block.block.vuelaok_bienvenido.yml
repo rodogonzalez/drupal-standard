@@ -1,0 +1,30 @@
+uuid: d7fec37c-6ce3-4c7a-ad0c-fac27ca94b2a
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:home_hero:d15fc804-7b12-42ac-be73-97d40d5c940d'
+  module:
+    - block_content
+    - system
+  theme:
+    - vuelaok
+id: vuelaok_bienvenido
+theme: vuelaok
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:d15fc804-7b12-42ac-be73-97d40d5c940d'
+settings:
+  id: 'block_content:d15fc804-7b12-42ac-be73-97d40d5c940d'
+  label: Bienvenido!
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/\r\n/inicio"

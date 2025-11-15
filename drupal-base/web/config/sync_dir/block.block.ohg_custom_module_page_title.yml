@@ -1,0 +1,20 @@
+uuid: 526c9a68-fe30-420d-9123-7ae1e3fc42e4
+langcode: en
+status: true
+dependencies:
+  theme:
+    - ohg_custom_module
+_core:
+  default_config_hash: 6aOgWsNTXjqrDm98TXSAjP6qd2nCijD1xw45MrnbK-Y
+id: ohg_custom_module_page_title
+theme: ohg_custom_module
+region: content
+weight: -5
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

@@ -1,0 +1,30 @@
+uuid: c005f7e9-0cc4-49cd-bfee-6b28b3fab1cb
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:hero_landing:c5064f77-09c3-40bd-8c81-2b0369b603da'
+  module:
+    - block_content
+    - system
+  theme:
+    - vuelaok
+id: vuelaok_peruhero
+theme: vuelaok
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:c5064f77-09c3-40bd-8c81-2b0369b603da'
+settings:
+  id: 'block_content:c5064f77-09c3-40bd-8c81-2b0369b603da'
+  label: 'Peru : Hero'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /peru

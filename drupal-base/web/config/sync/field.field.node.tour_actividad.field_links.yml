@@ -1,0 +1,23 @@
+uuid: 55481e2a-c587-4355-82d4-94df41b7cde6
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_links
+    - node.type.tour_actividad
+  module:
+    - link
+id: node.tour_actividad.field_links
+field_name: field_links
+entity_type: node
+bundle: tour_actividad
+label: Links
+description: 'Enlaces de Facebook, Instagram, Whatsapp, telegram, etc... '
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

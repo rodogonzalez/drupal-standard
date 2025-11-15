@@ -1,0 +1,25 @@
+uuid: 37cc81a5-eb5d-48be-88fe-e06dfb95be96
+langcode: es
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:f51ea364-c4d5-4b7d-9f2d-51dfd5641f9e'
+  module:
+    - block_content
+  theme:
+    - bartik
+id: adsensead2
+theme: bartik
+region: sidebar_first
+weight: -4
+provider: null
+plugin: 'block_content:f51ea364-c4d5-4b7d-9f2d-51dfd5641f9e'
+settings:
+  id: 'block_content:f51ea364-c4d5-4b7d-9f2d-51dfd5641f9e'
+  label: adsense-ad2
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

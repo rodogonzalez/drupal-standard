@@ -1,0 +1,21 @@
+uuid: 970e5ac9-6eb1-49e5-9cdb-d2dbc3edef65
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_idioma
+    - node.type.paises
+  module:
+    - options
+id: node.paises.field_idioma
+field_name: field_idioma
+entity_type: node
+bundle: paises
+label: idioma
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

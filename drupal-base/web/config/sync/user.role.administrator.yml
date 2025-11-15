@@ -1,0 +1,11 @@
+uuid: 57172f87-2f29-4e3c-998a-68d59da49808
+langcode: es
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Om6FEO7vZZMkPIbVvfxtdkWerQ2PvQM4sWUd6Q3ZnfI
+id: administrator
+label: Administrador
+weight: -7
+is_admin: true
+permissions: {  }

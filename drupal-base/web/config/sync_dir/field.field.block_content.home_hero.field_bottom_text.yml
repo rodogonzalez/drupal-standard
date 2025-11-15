@@ -1,0 +1,21 @@
+uuid: 4b2a7720-951b-4ed3-972d-4c430f3b4a20
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.home_hero
+    - field.storage.block_content.field_bottom_text
+id: block_content.home_hero.field_bottom_text
+field_name: field_bottom_text
+entity_type: block_content
+bundle: home_hero
+label: 'Bottom Text'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 'We’re here to help with coverage, financial, and educational resource needs'
+default_value_callback: ''
+settings: {  }
+field_type: string

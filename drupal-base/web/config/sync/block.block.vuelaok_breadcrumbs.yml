@@ -1,0 +1,27 @@
+uuid: 429976c2-5788-4fab-a054-e790aa5629cf
+langcode: es
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - vuelaok
+_core:
+  default_config_hash: zxQEIgHTXR_BKbGi2EVQ7fhVofdLUrW5MX7yUss3MRI
+id: vuelaok_breadcrumbs
+theme: vuelaok
+region: footer
+weight: -5
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    context_mapping: {  }
+    pages: '<front>'

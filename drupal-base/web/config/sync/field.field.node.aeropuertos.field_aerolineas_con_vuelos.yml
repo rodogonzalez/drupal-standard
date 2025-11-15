@@ -1,0 +1,28 @@
+uuid: f9bd7991-f805-42b9-b59e-188368be3bca
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_aerolineas_con_vuelos
+    - node.type.aerolineas
+    - node.type.aeropuertos
+id: node.aeropuertos.field_aerolineas_con_vuelos
+field_name: field_aerolineas_con_vuelos
+entity_type: node
+bundle: aeropuertos
+label: 'Aerolineas con Vuelos'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      aerolineas: aerolineas
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

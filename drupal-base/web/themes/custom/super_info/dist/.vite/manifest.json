@@ -1,0 +1,23 @@
+{
+  "static/fonts/avenir/AvenirNext-Bold.ttf": {
+    "file": "fonts/AvenirNext-Bold.ttf",
+    "src": "static/fonts/avenir/AvenirNext-Bold.ttf"
+  },
+  "static/fonts/avenir/AvenirNext-Regular.ttf": {
+    "file": "fonts/AvenirNext-Regular.ttf",
+    "src": "static/fonts/avenir/AvenirNext-Regular.ttf"
+  },
+  "static/js/main.js": {
+    "file": "main.js",
+    "name": "main",
+    "src": "static/js/main.js",
+    "isEntry": true,
+    "css": [
+      "main.css"
+    ],
+    "assets": [
+      "fonts/AvenirNext-Regular.ttf",
+      "fonts/AvenirNext-Bold.ttf"
+    ]
+  }
+}

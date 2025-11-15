@@ -1,0 +1,28 @@
+uuid: 5d83a440-0ef9-4ef3-a1d6-93923067a0ba
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_aeropuertos
+    - node.type.aeropuertos
+    - node.type.paises
+id: node.paises.field_aeropuertos
+field_name: field_aeropuertos
+entity_type: node
+bundle: paises
+label: Aeropuertos
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      aeropuertos: aeropuertos
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,23 @@
+uuid: 71d186e7-c168-410f-84dd-18b2f5bcc73c
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.tipos_de_actividades
+  module:
+    - text
+id: node.tipos_de_actividades.body
+field_name: body
+entity_type: node
+bundle: tipos_de_actividades
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

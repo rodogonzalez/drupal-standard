@@ -1,0 +1,21 @@
+uuid: 7e8035b0-a927-4697-bf67-8115b8fbcc61
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_video_region
+    - node.type.divisiones_territoriales
+  module:
+    - youtube
+id: node.divisiones_territoriales.field_video_region
+field_name: field_video_region
+entity_type: node
+bundle: divisiones_territoriales
+label: Video
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: youtube

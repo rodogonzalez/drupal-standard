@@ -1,0 +1,25 @@
+uuid: 5c1fceaa-8e77-46af-92ee-bde00d4e3aa3
+langcode: es
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - zinble
+_core:
+  default_config_hash: 4YQsfYdL4bPxRlUquciZAjqvDwYnC1830MmECbL-anc
+id: zinble_branding
+theme: zinble
+region: header
+weight: -7
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: true
+  use_site_name: false
+  use_site_slogan: false
+visibility: {  }

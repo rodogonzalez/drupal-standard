@@ -1,0 +1,25 @@
+uuid: 14701302-dc9e-4b77-8246-f6191f13ba18
+langcode: es
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:cba4473c-c0b9-4bf6-b0a9-927bef978792'
+  module:
+    - block_content
+  theme:
+    - bartik
+id: encabezado_2
+theme: bartik
+region: header
+weight: -9
+provider: null
+plugin: 'block_content:cba4473c-c0b9-4bf6-b0a9-927bef978792'
+settings:
+  id: 'block_content:cba4473c-c0b9-4bf6-b0a9-927bef978792'
+  label: Encabezado
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

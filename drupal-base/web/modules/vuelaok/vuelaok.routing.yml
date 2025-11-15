@@ -1,0 +1,7 @@
+vuelaok.content:
+  path: '/vuelaok/data/country'
+  defaults:
+    _controller: '\Drupal\vuelaok\Controller\ExportController::generate_result'
+    _title: 'VuelaOK Endpoint New :)'
+  requirements:
+    _permission: 'access content'

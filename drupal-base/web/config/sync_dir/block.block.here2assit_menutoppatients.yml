@@ -1,0 +1,29 @@
+uuid: e310a820-900e-4eef-a51b-2b7c09adf833
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.menu-top-patients
+  module:
+    - system
+  theme:
+    - here2assit
+id: here2assit_menutoppatients
+theme: here2assit
+region: secondary_menu
+weight: 0
+provider: null
+plugin: 'system_menu_block:menu-top-patients'
+settings:
+  id: 'system_menu_block:menu-top-patients'
+  label: 'Menu Top Patients'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/patients\r\n/patients/*\r\n/hcp\r\n/hcp/*"

@@ -1,0 +1,30 @@
+uuid: 76755253-3dd8-488b-a190-fc261c3ac09a
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - options
+id: block_content.field_side_description_type
+field_name: field_side_description_type
+entity_type: block_content
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: text
+      label: text
+    -
+      value: image
+      label: image
+    -
+      value: video
+      label: video
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

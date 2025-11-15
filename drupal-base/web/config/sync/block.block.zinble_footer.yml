@@ -1,0 +1,27 @@
+uuid: e93417eb-e3ff-49d8-8ed4-0444c4a9b2b2
+langcode: es
+status: false
+dependencies:
+  config:
+    - system.menu.footer
+  module:
+    - system
+  theme:
+    - zinble
+_core:
+  default_config_hash: P8CnRTm9E_gf1uSVbY0Ouy7MboE6DL0u4xYPLFwUCjA
+id: zinble_footer
+theme: zinble
+region: footer4
+weight: -12
+provider: null
+plugin: 'system_menu_block:footer'
+settings:
+  id: 'system_menu_block:footer'
+  label: 'Quick Contact'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 1
+  expand_all_items: false
+visibility: {  }

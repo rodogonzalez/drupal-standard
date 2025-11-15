@@ -1,0 +1,8 @@
+uuid: 7f5fe045-bcdd-488f-bbe9-36cf3e3c2442
+langcode: en
+status: true
+dependencies: {  }
+id: menu-profesionals
+label: 'Menu Profesionals'
+description: 'This is the menu for Medical Profesionals'
+locked: false

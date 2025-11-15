@@ -1,0 +1,48 @@
+pagacrypto.order.pay:
+  path: '/order'
+  defaults:
+    _form: '\Drupal\pagacrypto\Form\OrderPaymentForm'
+    _title: 'Orden de Deposito'
+  requirements:
+    _permission: 'access content'
+
+pagacrypto.settings:
+  path: '/admin/config/pagacrypto/settings'
+  defaults:
+    _form: '\Drupal\pagacrypto\Form\SettingsForm'
+    _title: 'Configuración de PagaCrypto'
+  requirements:
+    _permission: 'administer site configuration'
+
+
+pagacrypto.list:
+  path: '/admin/payments'
+  defaults:
+    _controller: '\Drupal\pagacrypto\Controller\PaymentsCrudController::list'
+    _title: 'Payments List'
+  requirements:
+    _permission: 'access content'
+
+pagacrypto.add:
+  path: '/admin/payments/add'
+  defaults:
+    _form: '\Drupal\pagacrypto\Form\PaymentsForm'
+    _title: 'Add Payment'
+  requirements:
+    _permission: 'access content'
+
+pagacrypto.edit:
+  path: '/admin/payments/{id}/edit'
+  defaults:
+    _form: '\Drupal\pagacrypto\Form\PaymentsForm'
+    _title: 'Edit Payment'
+  requirements:
+    _permission: 'access content'
+
+pagacrypto.delete:
+  path: '/admin/payments/{id}/delete'
+  defaults:
+    _form: '\Drupal\pagacrypto\Form\PaymentsDeleteForm'
+    _title: 'Delete Payment'
+  requirements:
+    _permission: 'access content'

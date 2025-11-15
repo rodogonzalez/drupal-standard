@@ -1,0 +1,80 @@
+uuid: 071472ef-b18b-4a73-9345-5c531c519596
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.box_grid_container
+    - field.field.block_content.box_grid_container.field_background_image
+    - field.field.block_content.box_grid_container.field_border_style
+    - field.field.block_content.box_grid_container.field_boxes
+    - field.field.block_content.box_grid_container.field_card_style
+    - field.field.block_content.box_grid_container.field_cta_style
+    - field.field.block_content.box_grid_container.field_grid_title
+    - image.style.thumbnail
+  module:
+    - field_layout
+    - image
+    - layout_discovery
+third_party_settings:
+  field_layout:
+    id: layout_onecol
+    settings:
+      label: ''
+id: block_content.box_grid_container.default
+targetEntityType: block_content
+bundle: box_grid_container
+mode: default
+content:
+  field_background_image:
+    type: image_image
+    weight: 2
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_border_style:
+    type: options_select
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_boxes:
+    type: entity_reference_autocomplete
+    weight: 6
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_card_style:
+    type: options_select
+    weight: 26
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_cta_style:
+    type: options_select
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_grid_title:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

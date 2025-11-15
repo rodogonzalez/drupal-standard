@@ -1,0 +1,21 @@
+uuid: 2aa73524-f301-4ced-b44e-662131771ab9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_video_pais
+    - node.type.pais
+  module:
+    - youtube
+id: node.pais.field_video_pais
+field_name: field_video_pais
+entity_type: node
+bundle: pais
+label: 'Video Pais'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: youtube

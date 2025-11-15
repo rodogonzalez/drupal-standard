@@ -1,0 +1,49 @@
+uuid: 854bc330-04c0-47ac-9ab7-7629b3929b6f
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.destinos.body
+    - field.field.node.destinos.field_departamento_provincia
+    - field.field.node.destinos.field_destinos_fotografias
+    - field.field.node.destinos.field_video
+    - image.style.medium
+    - node.type.destinos
+  module:
+    - image
+    - text
+    - user
+id: node.destinos.teaser
+targetEntityType: node
+bundle: destinos
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_destinos_fotografias:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_departamento_provincia: true
+  field_video: true
+  langcode: true

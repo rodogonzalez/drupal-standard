@@ -1,0 +1,14 @@
+uuid: c14f6c6d-8e82-41e6-ae53-ff0ee57ad61c
+langcode: es
+status: true
+dependencies:
+  module:
+    - system
+_core:
+  default_config_hash: pq_mEIu_B4widZN7Ap81iCJSjShFFdcL0jEiCi8VrDk
+id: anonymous
+label: 'Usuario anónimo'
+weight: -10
+is_admin: false
+permissions:
+  - 'access content'

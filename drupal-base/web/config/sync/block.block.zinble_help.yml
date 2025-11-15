@@ -1,0 +1,22 @@
+uuid: 60bf12f7-b174-4849-8334-1f6eff87abe4
+langcode: es
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - zinble
+_core:
+  default_config_hash: Tfd-Xz_k6nSkBC3D47orGtsryBxe0EN2ODHHdAWg4jw
+id: zinble_help
+theme: zinble
+region: help
+weight: -10
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

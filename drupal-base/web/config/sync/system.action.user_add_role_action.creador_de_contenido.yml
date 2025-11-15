@@ -1,0 +1,14 @@
+uuid: d49a6ca2-5c23-497d-b9e6-527f958aa108
+langcode: es
+status: true
+dependencies:
+  config:
+    - user.role.creador_de_contenido
+  module:
+    - user
+id: user_add_role_action.creador_de_contenido
+label: 'Añade el rol Creador de Contenido al(los) usuario(s) seleccionado(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: creador_de_contenido

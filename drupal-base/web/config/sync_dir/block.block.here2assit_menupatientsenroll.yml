@@ -1,0 +1,29 @@
+uuid: 5741f464-23d6-436a-95bc-c6836605d310
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.menu-patients-enroll
+  module:
+    - system
+  theme:
+    - here2assit
+id: here2assit_menupatientsenroll
+theme: here2assit
+region: primary_menu
+weight: -8
+provider: null
+plugin: 'system_menu_block:menu-patients-enroll'
+settings:
+  id: 'system_menu_block:menu-patients-enroll'
+  label: 'Menu Patients Enroll'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/hcp\r\n/patients\r\n/hcp/*\r\n/patients/*\r\n"

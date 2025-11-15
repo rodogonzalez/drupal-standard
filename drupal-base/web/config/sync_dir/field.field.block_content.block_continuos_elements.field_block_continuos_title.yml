@@ -1,0 +1,19 @@
+uuid: e300cdee-a434-45fd-aa8b-5a9fd217edbd
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_continuos_elements
+    - field.storage.block_content.field_block_continuos_title
+id: block_content.block_continuos_elements.field_block_continuos_title
+field_name: field_block_continuos_title
+entity_type: block_content
+bundle: block_continuos_elements
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

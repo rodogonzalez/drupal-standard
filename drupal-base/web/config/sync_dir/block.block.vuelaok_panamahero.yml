@@ -1,0 +1,30 @@
+uuid: c7f7a713-db6d-4252-ba9e-cad8a35f195b
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:hero_landing:a426e8e3-d43c-4fba-a7df-f9c59c244987'
+  module:
+    - block_content
+    - system
+  theme:
+    - vuelaok
+id: vuelaok_panamahero
+theme: vuelaok
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:a426e8e3-d43c-4fba-a7df-f9c59c244987'
+settings:
+  id: 'block_content:a426e8e3-d43c-4fba-a7df-f9c59c244987'
+  label: 'Panama : Hero'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /panama

@@ -1,0 +1,6 @@
+wellknown.admin_settings:
+  title: '.well-known paths'
+  description: 'Configure .well-known paths.'
+  parent: system.admin_config_development
+  route_name: wellknown.settings_form
+  weight: 100

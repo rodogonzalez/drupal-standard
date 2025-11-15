@@ -1,0 +1,23 @@
+uuid: ae6cd9db-9be0-4f3e-9d5b-ebc726881ec3
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.step_block
+    - field.storage.block_content.field_text_side
+  module:
+    - options
+id: block_content.step_block.field_text_side
+field_name: field_text_side
+entity_type: block_content
+bundle: step_block
+label: 'Text Side'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: left
+default_value_callback: ''
+settings: {  }
+field_type: list_string

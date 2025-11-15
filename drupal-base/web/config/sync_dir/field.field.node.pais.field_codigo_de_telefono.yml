@@ -1,0 +1,19 @@
+uuid: 2f768d3a-f220-49cc-9c15-563da445f269
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_codigo_de_telefono
+    - node.type.pais
+id: node.pais.field_codigo_de_telefono
+field_name: field_codigo_de_telefono
+entity_type: node
+bundle: pais
+label: 'Codigo de Telefono'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,21 @@
+uuid: d0c8ba30-8cae-4d32-91f6-2c6184b43795
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.box_grid_container
+    - field.storage.block_content.field_border_style
+  module:
+    - options
+id: block_content.box_grid_container.field_border_style
+field_name: field_border_style
+entity_type: block_content
+bundle: box_grid_container
+label: 'Border Style'
+description: 'This is to define the style of the border of each box'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

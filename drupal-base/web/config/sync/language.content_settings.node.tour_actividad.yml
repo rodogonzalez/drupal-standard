@@ -1,0 +1,11 @@
+uuid: 5efc8455-1132-466b-a398-f6e7aba4f161
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.tour_actividad
+id: node.tour_actividad
+target_entity_type_id: node
+target_bundle: tour_actividad
+default_langcode: site_default
+language_alterable: false

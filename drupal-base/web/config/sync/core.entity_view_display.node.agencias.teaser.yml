@@ -1,0 +1,41 @@
+uuid: 02f06cc9-2f07-4b1e-9273-b0e4c144d000
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.agencias.body
+    - field.field.node.agencias.field_email_agencia
+    - field.field.node.agencias.field_logo_agencia
+    - field.field.node.agencias.field_pais_de_agencia
+    - field.field.node.agencias.field_provincia_region
+    - field.field.node.agencias.field_telefono
+    - node.type.agencias
+  module:
+    - text
+    - user
+id: node.agencias.teaser
+targetEntityType: node
+bundle: agencias
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_email_agencia: true
+  field_logo_agencia: true
+  field_pais_de_agencia: true
+  field_provincia_region: true
+  field_telefono: true
+  langcode: true

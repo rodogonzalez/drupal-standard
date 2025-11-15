@@ -1,0 +1,30 @@
+uuid: a3f2b439-3a0f-4252-b262-ff5663dcb8fc
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.aerolineas.body
+    - node.type.aerolineas
+  module:
+    - text
+    - user
+id: node.aerolineas.teaser
+targetEntityType: node
+bundle: aerolineas
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

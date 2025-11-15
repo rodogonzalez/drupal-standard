@@ -1,0 +1,147 @@
+uuid: b0094bd4-29c6-42ce-96ca-01c237e1c823
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.paises.field_aerolineas
+    - field.field.node.paises.field_aeropuertos
+    - field.field.node.paises.field_background_country
+    - field.field.node.paises.field_bandera
+    - field.field.node.paises.field_body
+    - field.field.node.paises.field_codigo_telefono
+    - field.field.node.paises.field_divisiones_territoriales
+    - field.field.node.paises.field_idioma
+    - field.field.node.paises.field_mapa_en_el_mundo
+    - field.field.node.paises.field_moneda
+    - field.field.node.paises.field_politicas_covid19
+    - field.field.node.paises.field_video_info
+    - node.type.paises
+  module:
+    - image
+    - options
+    - text
+    - user
+    - youtube
+id: node.paises.default
+targetEntityType: node
+bundle: paises
+mode: default
+content:
+  field_aerolineas:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_aeropuertos:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_background_country:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_bandera:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_body:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_codigo_telefono:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_divisiones_territoriales:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: teaser
+      link: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_idioma:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_mapa_en_el_mundo:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_moneda:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_politicas_covid19:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_video_info:
+    type: youtube_video
+    label: hidden
+    settings:
+      youtube_size: responsive
+      youtube_width: ''
+      youtube_height: ''
+      youtube_autoplay: true
+      youtube_mute: true
+      youtube_loop: false
+      youtube_controls: false
+      youtube_autohide: false
+      youtube_iv_load_policy: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 11
+    region: content
+hidden:
+  langcode: true

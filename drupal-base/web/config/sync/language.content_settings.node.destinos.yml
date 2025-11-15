@@ -1,0 +1,11 @@
+uuid: f48ad70e-1d87-4d15-8534-5d81402b1ad3
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.destinos
+id: node.destinos
+target_entity_type_id: node
+target_bundle: destinos
+default_langcode: site_default
+language_alterable: false

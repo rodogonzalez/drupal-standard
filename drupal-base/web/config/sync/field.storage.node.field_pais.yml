@@ -1,0 +1,19 @@
+uuid: 1d247939-dedf-4b8f-8ca6-24dec0c909d8
+langcode: es
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_pais
+field_name: field_pais
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

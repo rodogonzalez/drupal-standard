@@ -1,0 +1,17 @@
+uuid: 252dc516-3791-4dd1-adeb-695082db8c1d
+langcode: es
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Agencias
+type: agencias
+description: 'Administra el directorio de agencias aquellas nuevas agencias en la plataforma'
+help: ''
+new_revision: false
+preview_mode: 0
+display_submitted: false

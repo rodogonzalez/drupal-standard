@@ -1,0 +1,8 @@
+uuid: 81876f3a-d86c-4d4b-abb9-7b8990fd2282
+langcode: en
+status: true
+dependencies: {  }
+id: hero_landing
+label: 'Hero Landing'
+revision: 0
+description: ''

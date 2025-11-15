@@ -1,0 +1,71 @@
+uuid: 32009c7b-18f9-4ebe-b9c4-481eef83da1a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.column_box
+    - field.field.block_content.column_box.field_column_content
+    - field.field.block_content.column_box.field_column_icon
+    - field.field.block_content.column_box.field_column_title
+    - field.field.block_content.column_box.field_primary_cta
+    - field.field.block_content.column_box.field_secondary_cta
+  module:
+    - image
+    - link
+    - text
+id: block_content.column_box.default
+targetEntityType: block_content
+bundle: column_box
+mode: default
+content:
+  field_column_content:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_column_icon:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_column_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_primary_cta:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_secondary_cta:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden: {  }

@@ -1,0 +1,22 @@
+uuid: 0e0b3b12-989c-4227-afb2-3c0786c0a11b
+langcode: es
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - zinble
+_core:
+  default_config_hash: m8vufMIhUdapz6D9rZBnK5zB5No6ITrukZKJu9hODyk
+id: zinble_powered
+theme: zinble
+region: footer
+weight: -6
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

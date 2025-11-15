@@ -1,0 +1,30 @@
+uuid: 62735d6e-0381-485f-9007-1468d7979917
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:hero_landing:80bcbfab-1c20-4a0b-8f01-bb2a9921215f'
+  module:
+    - block_content
+    - system
+  theme:
+    - vuelaok
+id: vuelaok_mexicohero
+theme: vuelaok
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:80bcbfab-1c20-4a0b-8f01-bb2a9921215f'
+settings:
+  id: 'block_content:80bcbfab-1c20-4a0b-8f01-bb2a9921215f'
+  label: 'Mexico : Hero'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /mexico

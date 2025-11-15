@@ -1,0 +1,30 @@
+uuid: 123cd0be-13b1-41d5-af36-520a4baa594e
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.division_territorial.body
+    - node.type.division_territorial
+  module:
+    - text
+    - user
+id: node.division_territorial.teaser
+targetEntityType: node
+bundle: division_territorial
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

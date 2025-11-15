@@ -1,0 +1,36 @@
+@font-face {
+    font-family: 'Avenir';
+    src: url("../fonts/avenir/AvenirNext-Regular.ttf") format('truetype');
+  }
+@font-face {
+    font-family: 'Avenir-bold';
+    src: url("../fonts/avenir/AvenirNext-Bold.ttf") format('truetype');
+  } 
+    
+@font-face {
+    font-family: 'Georgia';
+    src: url("../fonts/georgia/Georgia-Bold.ttf") format('truetype');
+  }
+
+$main-font-family:Avenir;
+
+*{
+    font-family: $main-font-family;
+}
+
+
+$card-body-bg : rgba(0,0,0,.3);
+$default-color-font: #000;
+
+.field--name-title{
+  text-transform: uppercase!important;
+}
+
+.tabs{
+  .nav-item{
+    a{
+      background-color: aqua;
+      color:#000;
+    }
+  }
+}

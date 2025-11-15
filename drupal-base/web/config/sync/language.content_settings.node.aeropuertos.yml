@@ -1,0 +1,11 @@
+uuid: bd84de96-cd93-41ea-bfd4-32270ee243f4
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.aeropuertos
+id: node.aeropuertos
+target_entity_type_id: node
+target_bundle: aeropuertos
+default_langcode: site_default
+language_alterable: false

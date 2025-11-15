@@ -1,0 +1,22 @@
+uuid: 0990564b-0f86-4fb9-b4a7-5f55d287e659
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - here2assit
+_core:
+  default_config_hash: NjcxOBrPOiK5-38t56DwFBDVY4yer7YSlbRWXFuHe7A
+id: here2assit_breadcrumbs
+theme: here2assit
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

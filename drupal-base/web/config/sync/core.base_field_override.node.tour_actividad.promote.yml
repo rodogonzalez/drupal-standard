@@ -1,0 +1,22 @@
+uuid: 8c04f647-333e-4e65-a269-41c31f3f756a
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.tour_actividad
+id: node.tour_actividad.promote
+field_name: promote
+entity_type: node
+bundle: tour_actividad
+label: 'Promocionado a la página principal'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Activado
+  off_label: Desactivado
+field_type: boolean

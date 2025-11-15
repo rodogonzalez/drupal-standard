@@ -1,0 +1,36 @@
+.view-filters {
+    .views-exposed-form{
+        display: none;
+    }    
+  }
+
+.view-id-frontpage{
+
+    img{
+        width:100px;
+        height:50px;
+    }
+}
+
+.view-id-noticias{
+    .page-item ,
+    .views-field-title{
+        a{
+            color: $default-color-font;
+        }
+    }
+    .views-row{
+        padding:10px;
+    }
+}
+
+.views-field-title{
+    text-transform: uppercase!important;
+}
+
+.view-view-noticias-pais{
+
+    .views-field-title{
+        padding:5px;
+    }
+}

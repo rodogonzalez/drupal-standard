@@ -1,0 +1,30 @@
+uuid: 359dbb54-bc6e-4c8c-921a-644bd8186463
+langcode: es
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:22caa28b-01f3-487f-aec5-d37b2e17bfbd'
+  module:
+    - block_content
+    - system
+  theme:
+    - claro
+id: adsensead3_2
+theme: claro
+region: content
+weight: -2
+provider: null
+plugin: 'block_content:22caa28b-01f3-487f-aec5-d37b2e17bfbd'
+settings:
+  id: 'block_content:22caa28b-01f3-487f-aec5-d37b2e17bfbd'
+  label: adsense-ad3
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: '<front>'

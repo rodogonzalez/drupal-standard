@@ -1,0 +1,23 @@
+uuid: 52fe6eb3-d605-4e10-a07b-0b4ae235419d
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.platillos_de_comida_tradicional_
+  module:
+    - text
+id: node.platillos_de_comida_tradicional_.body
+field_name: body
+entity_type: node
+bundle: platillos_de_comida_tradicional_
+label: 'Descripción '
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

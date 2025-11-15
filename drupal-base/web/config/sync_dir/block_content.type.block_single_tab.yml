@@ -1,0 +1,8 @@
+uuid: 7a776007-a7f7-49a7-a374-8d53cf1c6fb5
+langcode: en
+status: true
+dependencies: {  }
+id: block_single_tab
+label: 'Block Single Tab'
+revision: 0
+description: "This is the content of a single tab\t\r\n"

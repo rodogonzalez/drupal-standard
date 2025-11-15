@@ -1,0 +1,21 @@
+uuid: bc8707c3-3c15-4795-9443-1299eb6baf50
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_idiomas
+    - node.type.pais
+id: node.pais.field_idiomas
+field_name: field_idiomas
+entity_type: node
+bundle: pais
+label: Idiomas
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: Español
+default_value_callback: ''
+settings: {  }
+field_type: string

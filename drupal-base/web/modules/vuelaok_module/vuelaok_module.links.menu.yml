@@ -1,0 +1,6 @@
+vuelaok_module.settings_form:
+  title: vuelaok_module
+  description: Configure vuelaok_module.
+  parent: system.admin_config_system
+  route_name: vuelaok_module.settings_form
+  weight: 10

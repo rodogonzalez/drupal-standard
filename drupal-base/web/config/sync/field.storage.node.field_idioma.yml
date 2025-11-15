@@ -1,0 +1,42 @@
+uuid: 9eccaffb-c07c-479c-8999-01076c821173
+langcode: es
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_idioma
+field_name: field_idioma
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: ingles
+      label: ingles
+    -
+      value: espanol
+      label: espanol
+    -
+      value: aleman
+      label: aleman
+    -
+      value: italiano
+      label: italiano
+    -
+      value: frances
+      label: frances
+    -
+      value: portuges
+      label: portuges
+    -
+      value: mandarin
+      label: mandarin
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 3
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

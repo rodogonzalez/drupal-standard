@@ -1,0 +1,29 @@
+uuid: 6e46941c-aef8-4bc6-a756-41f04e997d49
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.box_grid_container
+    - block_content.type.column_box
+    - field.storage.block_content.field_boxes
+id: block_content.box_grid_container.field_boxes
+field_name: field_boxes
+entity_type: block_content
+bundle: box_grid_container
+label: Boxes
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      column_box: column_box
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

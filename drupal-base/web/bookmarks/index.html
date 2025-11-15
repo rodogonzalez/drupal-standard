@@ -1,0 +1,66 @@
+<title>QAT NEM MED App Navigator</title>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+<script>
+
+var dev_url = 'dev.mod.theipis.in';
+
+
+
+function build_url(){
+
+	var select1 = document.getElementById('developer');
+	var value_dev = select1.options[select1.selectedIndex].value;
+	
+	var select2 = document.getElementById('project');
+	var value_project = select2.options[select2.selectedIndex].value;
+	
+	var _url = value_dev + '.' + value_project + '.' + dev_url ; 
+	window.open("https://" + _url, "_blank");
+
+}
+
+function AddDeveloper(item) {
+  $('#developer').append('<option >' + item + '</option>');
+}
+
+function AddProject(item) {
+  $('#project').append('<option >' + item + '</option>');
+}
+
+function load_content(){
+
+	$.getJSON("file_content.json", function(json) {
+	
+		dev_url = json.dev_url_path;		
+		json.developers.forEach(AddDeveloper);
+		json.projects.forEach(AddProject);
+		
+	});
+
+}
+
+$( document ).ready(function() {
+	load_content();
+    
+});
+
+</script>
+<center>
+<div>
+<img src="qat-global-logo.jpg"><br><br><br>Choose developer: <br>
+<select id='developer'>
+<option value=''>Select a Developer</option>
+
+</select>
+<br><br>
+Choose Project:<br>
+<select id='project'>
+<option  value=''>Select a Project</option>
+</select>
+<br><br>
+<button onclick="build_url();">Go to </button>
+</div>
+</center>
+<h1>

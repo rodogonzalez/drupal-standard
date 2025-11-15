@@ -1,0 +1,20 @@
+uuid: c236722e-f357-493d-b361-bd7a4cce7e72
+langcode: es
+status: false
+dependencies:
+  theme:
+    - infoturistica
+_core:
+  default_config_hash: SI4hqHXIMah-TvegzHXxXR7soeY64xwoDszCLib85gg
+id: infoturistica_local_actions
+theme: infoturistica
+region: content
+weight: -3
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

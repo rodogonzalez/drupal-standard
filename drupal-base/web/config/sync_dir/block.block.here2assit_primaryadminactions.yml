@@ -1,0 +1,18 @@
+uuid: 1f3c929f-ff07-417e-8fc7-7d5ca79d478e
+langcode: en
+status: true
+dependencies:
+  theme:
+    - here2assit
+id: here2assit_primaryadminactions
+theme: here2assit
+region: content
+weight: 3
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

@@ -1,0 +1,29 @@
+uuid: 98df3fc9-8dff-45b8-9269-95868852b052
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_view_1row_2row_3row
+    - field.storage.block_content.field_featured_article
+    - node.type.page
+id: block_content.block_view_1row_2row_3row.field_featured_article
+field_name: field_featured_article
+entity_type: block_content
+bundle: block_view_1row_2row_3row
+label: 'Featured Article'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      page: page
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

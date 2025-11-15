@@ -1,0 +1,16 @@
+uuid: b5c1c867-a916-4050-8b31-04b21969a5c6
+langcode: es
+status: true
+dependencies:
+  module:
+    - shortcut
+    - system
+_core:
+  default_config_hash: btW6TFHajhy7Eo6YUvdFiPh4TcPggo8GBXYctjV6zag
+id: authenticated
+label: 'Usuario autenticado'
+weight: -9
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access shortcuts'

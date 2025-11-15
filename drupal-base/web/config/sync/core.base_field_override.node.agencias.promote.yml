@@ -1,0 +1,22 @@
+uuid: 47b8e547-7d2c-4a22-b859-fbc935524c99
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.agencias
+id: node.agencias.promote
+field_name: promote
+entity_type: node
+bundle: agencias
+label: 'Promocionado a la página principal'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Activado
+  off_label: Desactivado
+field_type: boolean

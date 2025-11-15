@@ -1,0 +1,4 @@
+administer vuelaok_module configuration:
+  title: 'Administer vuelaok_module configuration'
+  description: 'Optional description.'
+  restrict access: true

@@ -1,0 +1,26 @@
+uuid: 2729ddf7-245c-4bd7-bab5-ae19fa3cbc02
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_single_tab
+    - field.storage.block_content.field_tab_content
+    - filter.format.ckeditor
+    - filter.format.plain_text
+  module:
+    - text
+id: block_content.block_single_tab.field_tab_content
+field_name: field_tab_content
+entity_type: block_content
+bundle: block_single_tab
+label: Content
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - ckeditor
+    - plain_text
+field_type: text_long

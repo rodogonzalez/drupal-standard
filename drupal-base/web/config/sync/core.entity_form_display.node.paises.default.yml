@@ -1,0 +1,164 @@
+uuid: a66118ee-26a6-4aac-8211-6da8c4ebcc37
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.paises.field_aerolineas
+    - field.field.node.paises.field_aeropuertos
+    - field.field.node.paises.field_background_country
+    - field.field.node.paises.field_bandera
+    - field.field.node.paises.field_body
+    - field.field.node.paises.field_codigo_telefono
+    - field.field.node.paises.field_divisiones_territoriales
+    - field.field.node.paises.field_idioma
+    - field.field.node.paises.field_mapa_en_el_mundo
+    - field.field.node.paises.field_moneda
+    - field.field.node.paises.field_politicas_covid19
+    - field.field.node.paises.field_video_info
+    - image.style.thumbnail
+    - node.type.paises
+  module:
+    - image
+    - path
+    - text
+    - youtube
+id: node.paises.default
+targetEntityType: node
+bundle: paises
+mode: default
+content:
+  field_aerolineas:
+    type: entity_reference_autocomplete
+    weight: 9
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_aeropuertos:
+    type: entity_reference_autocomplete
+    weight: 10
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_background_country:
+    type: image_image
+    weight: 26
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_bandera:
+    type: image_image
+    weight: 1
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_body:
+    type: text_textarea_with_summary
+    weight: 14
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  field_codigo_telefono:
+    type: string_textfield
+    weight: 12
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_divisiones_territoriales:
+    type: entity_reference_autocomplete
+    weight: 7
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_mapa_en_el_mundo:
+    type: image_image
+    weight: 11
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_moneda:
+    type: string_textfield
+    weight: 6
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_politicas_covid19:
+    type: text_textarea
+    weight: 13
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_video_info:
+    type: youtube
+    weight: 8
+    region: content
+    settings:
+      placeholder_url: ''
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  promote:
+    type: boolean_checkbox
+    weight: 2
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  sticky:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_idioma: true
+  langcode: true
+  uid: true

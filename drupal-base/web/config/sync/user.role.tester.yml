@@ -1,0 +1,9 @@
+uuid: 28c2b6a3-f9b8-4474-ad7b-bf56b8933293
+langcode: es
+status: true
+dependencies: {  }
+id: tester
+label: tester
+weight: -6
+is_admin: null
+permissions: {  }

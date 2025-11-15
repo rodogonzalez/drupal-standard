@@ -1,0 +1,18 @@
+uuid: f9217573-5d88-4d87-acc7-24b97b517580
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.paises
+id: node.paises.title
+field_name: title
+entity_type: node
+bundle: paises
+label: Nombre
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

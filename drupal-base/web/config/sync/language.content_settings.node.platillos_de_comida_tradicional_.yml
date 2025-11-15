@@ -1,0 +1,11 @@
+uuid: 358d0c3b-ffec-422b-9d71-ba22af904898
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.platillos_de_comida_tradicional_
+id: node.platillos_de_comida_tradicional_
+target_entity_type_id: node
+target_bundle: platillos_de_comida_tradicional_
+default_langcode: site_default
+language_alterable: false

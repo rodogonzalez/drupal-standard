@@ -1,0 +1,44 @@
+google_calendar.settings:
+  type: config_object
+  mapping:
+    cleanup_policy:
+      label: Cleanup policy
+      type: string
+
+    horizon_refresh:
+      label: Horizon refresh interval
+      type: string
+
+    entity_ownership:
+      label: Ownership policy
+      type: string
+
+    default_event_owner:
+      label: User ID of default / fixed owner
+      type: integer
+
+    cron_frequency:
+      label: Minimum period between updates
+      type: integer
+
+    client_secret_type:
+      label: Auth Plugin ID
+      type: string
+
+    client_secret_config:
+      label: Config data for Auth plugin
+      type: google_secrets.auth.[%parent.client_secret_type]
+
+google_secrets.auth.static_file:
+  type: config_object
+  mapping:
+    secret_file_name:
+      type: string
+      label: The JSON secrets file filename (Drupal root relative or absolute)
+
+google_secrets.auth.managed_file:
+  type: config_object
+  mapping:
+    secret_file_id:
+      type: int
+      label: The File entity ID of the JSON secrets file.

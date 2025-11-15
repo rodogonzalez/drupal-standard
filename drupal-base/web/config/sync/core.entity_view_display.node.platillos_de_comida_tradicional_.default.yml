@@ -1,0 +1,51 @@
+uuid: 5466f060-c8dc-4364-ad61-cfdcc20ae8e5
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.platillos_de_comida_tradicional_.body
+    - field.field.node.platillos_de_comida_tradicional_.field_fotos
+    - field.field.node.platillos_de_comida_tradicional_.field_paises
+    - node.type.platillos_de_comida_tradicional_
+  module:
+    - image
+    - text
+    - user
+id: node.platillos_de_comida_tradicional_.default
+targetEntityType: node
+bundle: platillos_de_comida_tradicional_
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_fotos:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_paises:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

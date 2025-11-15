@@ -1,0 +1,29 @@
+uuid: 2e53e6ad-614b-4193-a3e5-d98882e9bb5f
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pais_de_agencia
+    - node.type.agencias
+    - node.type.paises
+id: node.agencias.field_pais_de_agencia
+field_name: field_pais_de_agencia
+entity_type: node
+bundle: agencias
+label: 'Pais de Agencia'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      paises: paises
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

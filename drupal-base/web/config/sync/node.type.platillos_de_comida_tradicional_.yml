@@ -1,0 +1,17 @@
+uuid: 458fb774-0e57-44ba-af12-c1d5cf85b90b
+langcode: es
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Platillos de Comida tradicional'
+type: platillos_de_comida_tradicional_
+description: ''
+help: ''
+new_revision: false
+preview_mode: 0
+display_submitted: false

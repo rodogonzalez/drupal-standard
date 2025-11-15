@@ -1,0 +1,38 @@
+uuid: e4f97f67-fb1a-427c-98c1-b0196ef1f3fd
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.testimonial_section
+    - field.storage.block_content.field_testimonial_picture
+  module:
+    - image
+id: block_content.testimonial_section.field_testimonial_picture
+field_name: field_testimonial_picture
+entity_type: block_content
+bundle: testimonial_section
+label: 'Testimonial Picture'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'png gif jpg jpeg'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: false
+  alt_field_required: true
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

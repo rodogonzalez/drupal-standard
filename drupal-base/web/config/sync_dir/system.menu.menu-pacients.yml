@@ -1,0 +1,8 @@
+uuid: 52ef8b82-cc4b-486f-9c04-d9e953c959fc
+langcode: en
+status: true
+dependencies: {  }
+id: menu-pacients
+label: 'Menu Pacients'
+description: 'This is the menu for Pacients'
+locked: false

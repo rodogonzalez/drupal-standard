@@ -1,0 +1,14 @@
+pagacrypto.settings:
+  type: config_object
+  label: 'Pagacrypto Settings'
+  mapping:
+    OKTOKEN_API_KEY:
+      type: string
+      label: 'OKTOKEN_API_KEY'
+    BLOCKCHAIN_API_CHECK:
+      type: string
+      label: 'BLOCKCHAIN_API_CHECK'
+    LTC_WALLET:
+      type: string
+      label: 'LTC_WALLET'
+

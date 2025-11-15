@@ -1,0 +1,27 @@
+uuid: 65d22d93-47ae-4fed-883e-a33e75bd185e
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.home_hero
+    - field.storage.block_content.field_float_text
+    - filter.format.ckeditor
+  module:
+    - text
+id: block_content.home_hero.field_float_text
+field_name: field_float_text
+entity_type: block_content
+bundle: home_hero
+label: 'Float text'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: '<span class="red">Hans</span><span>Takeda Oncology</span><span>Here2Assist® patient</span>'
+    format: ckeditor
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - ckeditor
+field_type: text

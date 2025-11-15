@@ -1,0 +1,17 @@
+uuid: 70f23523-d0c4-4905-82e8-4802f83d9c28
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Division Territorial'
+type: division_territorial
+description: ''
+help: ''
+new_revision: false
+preview_mode: 0
+display_submitted: false

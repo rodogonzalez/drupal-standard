@@ -1,0 +1,28 @@
+uuid: ae248f28-c3fd-4a35-8278-1e9f33e76400
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pais
+    - node.type.hospedajes
+    - node.type.paises
+id: node.hospedajes.field_pais
+field_name: field_pais
+entity_type: node
+bundle: hospedajes
+label: Pais
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      paises: paises
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

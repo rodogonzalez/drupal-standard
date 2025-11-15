@@ -1,0 +1,38 @@
+uuid: 43081f36-67c8-47cf-9e01-f5028a8eed35
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_logo_agencia
+    - node.type.agencias
+  module:
+    - image
+id: node.agencias.field_logo_agencia
+field_name: field_logo_agencia
+entity_type: node
+bundle: agencias
+label: 'Logo Agencia'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'png gif jpg jpeg'
+  max_filesize: 2mb
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: false
+  alt_field_required: true
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

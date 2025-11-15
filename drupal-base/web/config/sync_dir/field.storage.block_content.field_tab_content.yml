@@ -1,0 +1,19 @@
+uuid: 4f10d0bf-c196-4a3b-b13d-afc314b2cf2e
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - text
+id: block_content.field_tab_content
+field_name: field_tab_content
+entity_type: block_content
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

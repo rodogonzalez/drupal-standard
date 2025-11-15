@@ -1,0 +1,39 @@
+uuid: c2dc2f3c-b52c-4751-aca7-59323e275787
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_tab_content
+    - field.field.block_content.block_tab_content.field_tabs
+  module:
+    - field_layout
+    - layout_discovery
+third_party_settings:
+  field_layout:
+    id: layout_onecol
+    settings:
+      label: ''
+id: block_content.block_tab_content.default
+targetEntityType: block_content
+bundle: block_tab_content
+mode: default
+content:
+  field_tabs:
+    type: entity_reference_autocomplete
+    weight: 26
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

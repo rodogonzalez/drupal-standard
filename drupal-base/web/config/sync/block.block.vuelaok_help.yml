@@ -1,0 +1,22 @@
+uuid: 598587a8-f897-4810-856c-c2e66706ccf5
+langcode: es
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - vuelaok
+_core:
+  default_config_hash: Tfd-Xz_k6nSkBC3D47orGtsryBxe0EN2ODHHdAWg4jw
+id: vuelaok_help
+theme: vuelaok
+region: content
+weight: -2
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

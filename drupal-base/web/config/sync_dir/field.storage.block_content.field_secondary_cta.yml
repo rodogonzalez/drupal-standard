@@ -1,0 +1,19 @@
+uuid: d428a88c-3c8b-4bd6-a5d8-711f3ba8ab0b
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - link
+id: block_content.field_secondary_cta
+field_name: field_secondary_cta
+entity_type: block_content
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

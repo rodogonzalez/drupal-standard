@@ -1,0 +1,37 @@
+uuid: b2e0a359-6183-4644-a70c-f58cb9c412f1
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.agencias
+    - node.type.destinos
+    - node.type.divisiones_territoriales
+    - node.type.paises
+    - node.type.seguros
+    - node.type.tour_actividad
+  module:
+    - calendar
+    - node
+    - path
+id: creador_de_contenido
+label: 'Creador de Contenido'
+weight: -8
+is_admin: null
+permissions:
+  - 'administer calendar settings'
+  - 'administer url aliases'
+  - 'create agencias content'
+  - 'create destinos content'
+  - 'create divisiones_territoriales content'
+  - 'create paises content'
+  - 'create tour_actividad content'
+  - 'create url aliases'
+  - 'delete own seguros content'
+  - 'delete own tour_actividad content'
+  - 'edit any paises content'
+  - 'edit own agencias content'
+  - 'edit own destinos content'
+  - 'edit own divisiones_territoriales content'
+  - 'edit own paises content'
+  - 'edit own tour_actividad content'
+  - 'view own unpublished content'

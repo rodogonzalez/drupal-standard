@@ -1,0 +1,86 @@
+uuid: 82582407-57c7-48c8-a399-f1555d945f48
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.step_block
+    - core.entity_view_mode.block_content.full
+    - field.field.block_content.step_block.field_cta
+    - field.field.block_content.step_block.field_description
+    - field.field.block_content.step_block.field_side_description_type
+    - field.field.block_content.step_block.field_side_image_description
+    - field.field.block_content.step_block.field_side_video_url
+    - field.field.block_content.step_block.field_text_side
+    - field.field.block_content.step_block.field_text_side_description
+    - field.field.block_content.step_block.field_title
+  module:
+    - image
+    - layout_builder
+    - link
+    - options
+    - text
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+id: block_content.step_block.full
+targetEntityType: block_content
+bundle: step_block
+mode: full
+content:
+  field_cta:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_side_description_type:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_side_image_description:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_side_video_url:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_text_side: true
+  field_text_side_description: true

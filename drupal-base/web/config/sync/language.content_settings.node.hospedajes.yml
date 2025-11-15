@@ -1,0 +1,11 @@
+uuid: ea40e352-3f93-48d0-ae87-3e5d7c1d4c4f
+langcode: es
+status: true
+dependencies:
+  config:
+    - node.type.hospedajes
+id: node.hospedajes
+target_entity_type_id: node
+target_bundle: hospedajes
+default_langcode: site_default
+language_alterable: false

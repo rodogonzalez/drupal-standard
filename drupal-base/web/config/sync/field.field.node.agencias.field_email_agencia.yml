@@ -1,0 +1,19 @@
+uuid: 55930710-dc28-40c0-b4b7-460669ba2ee8
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_email_agencia
+    - node.type.agencias
+id: node.agencias.field_email_agencia
+field_name: field_email_agencia
+entity_type: node
+bundle: agencias
+label: 'Correo Electronico'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: email

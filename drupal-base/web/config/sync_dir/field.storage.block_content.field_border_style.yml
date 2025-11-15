@@ -1,0 +1,27 @@
+uuid: d42a24d9-6c1d-4709-9f81-972c1fa41e41
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - options
+id: block_content.field_border_style
+field_name: field_border_style
+entity_type: block_content
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: simple-rounded
+      label: simple-rounded
+    -
+      value: icon-on-top
+      label: icon-on-top
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

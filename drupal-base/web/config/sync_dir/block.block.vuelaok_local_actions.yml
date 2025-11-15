@@ -1,0 +1,20 @@
+uuid: 2680ec56-53a6-4a61-a26e-09c4c8d7c500
+langcode: en
+status: true
+dependencies:
+  theme:
+    - vuelaok
+_core:
+  default_config_hash: CdXfDmRgAvms7EQovxxWPdYi0GitxeRbVtScYK16ZH0
+id: vuelaok_local_actions
+theme: vuelaok
+region: content
+weight: -10
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

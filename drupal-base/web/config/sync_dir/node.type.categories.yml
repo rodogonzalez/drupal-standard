@@ -1,0 +1,17 @@
+uuid: 972614fa-90f1-4dfa-b12a-85669fc1b350
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Categories
+type: categories
+description: ''
+help: ''
+new_revision: false
+preview_mode: 0
+display_submitted: false

@@ -1,0 +1,23 @@
+uuid: 5204f8b0-629a-4c87-9b96-c32d74b7d55a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.box_grid_container
+    - field.storage.block_content.field_cta_style
+  module:
+    - options
+id: block_content.box_grid_container.field_cta_style
+field_name: field_cta_style
+entity_type: block_content
+bundle: box_grid_container
+label: 'CTA Style'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: classic
+default_value_callback: ''
+settings: {  }
+field_type: list_string

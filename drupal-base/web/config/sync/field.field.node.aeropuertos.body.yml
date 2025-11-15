@@ -1,0 +1,23 @@
+uuid: d85e9c85-9a9e-4b7d-b688-8daae5071507
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.aeropuertos
+  module:
+    - text
+id: node.aeropuertos.body
+field_name: body
+entity_type: node
+bundle: aeropuertos
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

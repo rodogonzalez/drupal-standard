@@ -1,0 +1,5 @@
+name: 'digibyte_id'
+type: module
+description: 'This module allows users to sign in using DigiID as autenticator'
+package: cryptotaller
+core_version_requirement: ^10 || ^11

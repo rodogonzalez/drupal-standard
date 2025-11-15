@@ -1,0 +1,29 @@
+uuid: 1486431e-a169-46d2-9e49-9fe7f776b153
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.block_continuos_elements
+    - block_content.type.block_single_row
+    - field.storage.block_content.field_elements
+id: block_content.block_continuos_elements.field_elements
+field_name: field_elements
+entity_type: block_content
+bundle: block_continuos_elements
+label: Elements
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      block_single_row: block_single_row
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

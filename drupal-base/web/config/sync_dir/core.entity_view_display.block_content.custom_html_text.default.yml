@@ -1,0 +1,22 @@
+uuid: 4eb4178e-fb68-4ff8-a48f-adcecbd7def0
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.custom_html_text
+    - field.field.block_content.custom_html_text.field_custom_content
+  module:
+    - text
+id: block_content.custom_html_text.default
+targetEntityType: block_content
+bundle: custom_html_text
+mode: default
+content:
+  field_custom_content:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

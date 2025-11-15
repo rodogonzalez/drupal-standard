@@ -1,0 +1,24 @@
+uuid: 8325911b-1d3d-4a40-bc9c-437c183809e8
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.paises
+  module:
+    - views
+  theme:
+    - vuelaok
+id: vuelaok_views_block__paises_block_1
+theme: vuelaok
+region: footer
+weight: -4
+provider: null
+plugin: 'views_block:paises-block_1'
+settings:
+  id: 'views_block:paises-block_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility: {  }
