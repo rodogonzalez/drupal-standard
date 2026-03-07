@@ -1,6 +1,6 @@
-pagacrypto.settings:
+xcoinmarket.settings:
   type: config_object
-  label: 'Pagacrypto Settings'
+  label: 'XCOIN-MARKET Settings'
   mapping:
     OKTOKEN_API_KEY:
       type: string

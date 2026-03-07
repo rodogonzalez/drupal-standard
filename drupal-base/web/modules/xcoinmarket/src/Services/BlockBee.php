@@ -1,6 +1,6 @@
 <?php
 
-namespace Drupal\pagacrypto\Services;
+namespace Drupal\xcoinmarket\Services;
 
 use Exception;
 

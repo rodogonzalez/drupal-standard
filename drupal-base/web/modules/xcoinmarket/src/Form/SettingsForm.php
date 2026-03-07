@@ -1,6 +1,6 @@
 <?php
 
-namespace Drupal\pagacrypto\Form;
+namespace Drupal\xcoinmarket\Form;
 
 use Drupal\Core\Form\ConfigFormBase;
 use Drupal\Core\Form\FormStateInterface;
@@ -11,21 +11,21 @@ class SettingsForm extends ConfigFormBase {
    * {@inheritdoc}
    */
   protected function getEditableConfigNames() {
-    return ['pagacrypto.settings'];
+    return ['xcoinmarket.settings'];
   }
 
   /**
    * {@inheritdoc}
    */
   public function getFormId() {
-    return 'pagacrypto_settings_form';
+    return 'xcoinmarket_settings_form';
   }
 
   /**
    * {@inheritdoc}
    */
   public function buildForm(array $form, FormStateInterface $form_state) {
-    $config = $this->config('pagacrypto.settings');
+    $config = $this->config('xcoinmarket.settings');
 
     $form['BLOCKCHAIN_API_CHECK'] = [
       '#type' => 'textfield',
@@ -60,7 +60,7 @@ class SettingsForm extends ConfigFormBase {
    * {@inheritdoc}
    */
   public function submitForm(array &$form, FormStateInterface $form_state) {
-    $this->config('pagacrypto.settings')
+    $this->config('xcoinmarket.settings')
       ->set('OKTOKEN_API_KEY', $form_state->getValue('OKTOKEN_API_KEY'))
       ->set('BLOCKCHAIN_API_CHECK', $form_state->getValue('BLOCKCHAIN_API_CHECK'))
       ->set('LTC_WALLET', $form_state->getValue('LTC_WALLET'))

@@ -1,0 +1,5 @@
+name: 'XCoinMarket'
+type: module
+description: 'Este es un modulo que le agrega la funcionalidad de crear una tienda en linea con un punto de venta POS que acepta cryptomonedas.'
+package: Custom
+core_version_requirement: ^10 || ^11

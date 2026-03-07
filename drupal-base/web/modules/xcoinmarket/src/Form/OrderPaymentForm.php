@@ -1,6 +1,6 @@
 <?php
 
-namespace Drupal\pagacrypto\Form;
+namespace Drupal\xcoinmarket\Form;
 
 use Drupal\Core\Form\FormBase;
 use Drupal\Core\Form\FormStateInterface;
@@ -53,8 +53,6 @@ class OrderPaymentForm extends FormBase {
 
   public function submitForm(array &$form, FormStateInterface $form_state) {
 
-dd('Hola , poner el QR para el deposito de ese monto');
-
     $conn = Database::getConnection();
     $fields = [
       'amount' => $form_state->getValue('amount'),
@@ -73,6 +71,6 @@ dd('Hola , poner el QR para el deposito de ese monto');
       \Drupal::messenger()->addMessage('Payment saved.');
     }
 
-    $form_state->setRedirect('pagacrypto.list');
+    $form_state->setRedirect('xcoinmarket.list');
   }
 }

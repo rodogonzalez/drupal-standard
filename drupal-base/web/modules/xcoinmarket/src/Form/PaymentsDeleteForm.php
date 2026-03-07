@@ -1,6 +1,6 @@
 <?php
 
-namespace Drupal\pagacrypto\Form;
+namespace Drupal\xcoinmarket\Form;
 
 use Drupal\Core\Form\ConfirmFormBase;
 use Drupal\Core\Form\FormStateInterface;
@@ -20,7 +20,7 @@ class PaymentsDeleteForm extends ConfirmFormBase {
   }
 
   public function getCancelUrl() {
-    return new Url('pagacrypto.list');
+    return new Url('xcoinmarket.list');
   }
 
   public function getConfirmText() {

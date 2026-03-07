@@ -1,5 +1,0 @@
-name: 'Pagacrypto'
-type: module
-description: 'Este es un modulo que le agrega la funcionalidad de recibir saldos de criptomonedas y algunas operaciones de pago adicionales.'
-package: Custom
-core_version_requirement: ^10 || ^11

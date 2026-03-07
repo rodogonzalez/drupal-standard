@@ -1,0 +1,304 @@
+<?php
+
+/**
+ * @file
+ * Install, update and uninstall functions for the xcoinmarket module.
+ */
+
+use Drupal\Core\Database\Schema;
+
+function xcoinmarket_schema()
+{
+
+  $schema = [];
+
+  /**
+   * Tabla crypto_order_payments
+   */
+  $schema['crypto_order_payments'] = [
+    'description' => 'Pagos recibidos en criptomonedas por orden.',
+    'fields'      => [
+      'id'              => ['type' => 'serial', 'not null' => TRUE],
+      'order_id'        => ['type' => 'int', 'null' => FALSE,],
+      'amount_received' => ['type' => 'float', 'null' => FALSE,],
+      'fee'             => ['type' => 'float', 'null' => FALSE,],
+      'transaction_id'  => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      //  'payment_details' => ['type' => 'text', 'size' => 'big', 'not null' => FALSE,],
+      'created_at'      => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at'      => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+    ],
+    'primary key' => ['id'],
+    'indexes'     => [
+      'order_id' => ['order_id'],
+    ],
+  ];
+
+
+
+  $schema['customers'] = [
+    'description' => 'Clientes del sistema.',
+    'fields'      => [
+      'id'         => ['type' => 'serial', 'not null' => TRUE],
+      'first_name' => ['type' => 'varchar', 'length' => 20, 'null' => FALSE,],
+      'last_name'  => ['type' => 'varchar', 'length' => 20, 'null' => FALSE,],
+      'email'      => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'phone'      => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'address'    => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'avatar'     => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'users_id'   => ['type' => 'int', 'null' => FALSE,],
+      'created_at' => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at' => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+    ],
+    'primary key' => ['id'],
+    'indexes'     => [
+      'users_id' => ['users_id'],
+    ],
+  ];
+
+  $schema['orders'] = [
+    'description' => 'Ordenes del sistema.',
+    'fields'      => [
+      'id'                         => ['type' => 'serial', 'not null' => TRUE],
+      'customer_id'                => ['type' => 'int', 'not null' => FALSE,],
+      'stores_id'                  => ['type' => 'int', 'null' => FALSE,],
+      'users_id'                   => ['type' => 'int', 'null' => FALSE,],
+      'status'                     => ['type' => 'varchar', 'length' => 20, 'null' => FALSE, 'default' => 'process',],
+      'currency'                   => ['type' => 'varchar', 'length' => 10, 'null' => FALSE, 'default' => 'ltc',],
+      'crypto_wallet_total_amount' => ['type' => 'float', 'not null' => FALSE,],
+      'crypto_wallet_total_paid'   => ['type' => 'float', 'not null' => FALSE,],
+      'crypto_wallet_transaction'  => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'completed_at'               => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'created_at'                 => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at'                 => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+    ],
+    'primary key' => ['id'],
+    'indexes'     => [
+      'customer_id' => ['customer_id'],
+      'users_id'    => ['users_id'],
+    ],
+  ];
+
+  $schema['order_items'] = [
+    'description' => 'Productos dentro de una orden.',
+    'fields'      => [
+      'id'         => ['type' => 'serial', 'not null' => TRUE],
+      'price'      => ['type' => 'numeric', 'precision' => 14, 'scale' => 4, 'null' => FALSE,],
+      'quantity'   => ['type' => 'int', 'null' => FALSE, 'default' => 1,],
+      'order_id'   => ['type' => 'int', 'null' => FALSE,],
+      'product_id' => ['type' => 'int', 'null' => FALSE,],
+      'created_at' => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at' => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+    ],
+    'primary key' => ['id'],
+    'indexes'     => [
+      'order_id'   => ['order_id'],
+      'product_id' => ['product_id'],
+    ],
+  ];
+
+  $schema['orders'] = [
+    'description' => 'Orders table',
+    'fields'      => [
+      'id'                         => ['type' => 'serial', 'not null' => TRUE],
+      'customer_id'                => ['type' => 'int', 'not null' => FALSE,],
+      'stores_id'                  => ['type' => 'int', 'null' => FALSE,],
+      'users_id'                   => ['type' => 'int', 'null' => FALSE,],
+      'status'                     => ['type' => 'varchar', 'length' => 20, 'default' => 'process',],
+      'currency'                   => ['type' => 'varchar', 'length' => 10, 'default' => 'ltc',],
+      'crypto_wallet_total_amount' => ['type' => 'float', 'not null' => FALSE,],
+      'crypto_wallet_total_paid'   => ['type' => 'float', 'not null' => FALSE,],
+      'crypto_wallet_transaction'  => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'completed_at'               => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'created_at'                 => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at'                 => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+    ],
+    'primary key' => ['id'],
+    'indexes'     => [
+      'customer_id' => ['customer_id'],
+      'users_id'    => ['users_id'],
+    ],
+  ];
+
+  $schema['payments'] = [
+    'description' => 'Payments table',
+    'fields'      => [
+      'id'         => ['type' => 'serial', 'not null' => TRUE],
+      'users_id'   => ['type' => 'int', 'null' => FALSE,],
+      'amount'     => ['type' => 'numeric', 'precision' => 14, 'scale' => 4, 'null' => FALSE,],
+      'order_id'   => ['type' => 'int', 'null' => FALSE,],
+      'created_at' => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at' => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+    ],
+    'primary key' => ['id'],
+    'indexes'     => [
+      'order_id' => ['order_id'],
+      'users_id' => ['users_id'],
+    ],
+  ];
+
+  $schema['product_categories'] = [
+    'description' => 'Product categories',
+    'fields'      => [
+      'id'         => ['type' => 'serial', 'not null' => TRUE],
+      'users_id'   => ['type' => 'int', 'null' => FALSE,],
+      'name'       => ['type' => 'varchar', 'length' => 255, 'null' => FALSE,],
+      'created_at' => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at' => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+    ],
+    'primary key' => ['id'],
+  ];
+
+  $schema['products'] = [
+    'description' => 'Products table',
+    'fields'      => [
+      'id'                    => ['type' => 'serial', 'not null' => TRUE],
+      'stores_id'             => ['type' => 'int', 'null' => FALSE,],
+      'product_categories_id' => ['type' => 'int', 'null' => FALSE,],
+      'name'                  => ['type' => 'varchar', 'length' => 255, 'null' => FALSE,],
+      'description'           => ['type' => 'text', 'not null' => FALSE,],
+      'image'                 => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'barcode'               => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'price'                 => ['type' => 'numeric', 'precision' => 14, 'scale' => 2, 'null' => FALSE,],
+      'quantity'              => ['type' => 'int', 'default' => 1,],
+      'status'                => ['type' => 'int', 'size' => 'tiny', 'default' => 1,],
+      'created_at'            => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at'            => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+    ],
+    'primary key' => ['id'],
+    'unique keys' => [
+      'barcode_unique' => ['barcode'],
+    ],
+  ];
+
+  $schema['store_categories'] = [
+    'description' => 'Categorias de tiendas.',
+    'fields'      => [
+      'id'   => ['type' => 'serial', 'not null' => TRUE],
+      'name' => ['description' => 'Nombre de la categoria', 'type' => 'varchar', 'length' => 255, 'null' => FALSE,],
+      'icon' => ['description' => 'Icono de la categoria', 'type' => 'varchar', 'length' => 255, 'default' => 'la-store-alt', 'not null' => FALSE,],
+    ],
+    'primary key' => ['id'],
+  ];
+
+  $schema['store_withdrawal'] = [
+    'description' => 'Retiros de tiendas hacia cuentas bancarias.',
+    'fields'      => [
+      'id'                    => ['type' => 'serial', 'not null' => TRUE],
+      'users_id'              => ['description' => 'Usuario que solicita el retiro', 'type' => 'int', 'not null' => TRUE, 'default' => 0,],
+      'processed_by_users_id' => ['description' => 'Usuario que procesa el retiro', 'type' => 'int', 'size' => 'big', 'not null' => FALSE,],
+      'amount'                => ['description' => 'Monto del retiro', 'type' => 'numeric', 'precision' => 8, 'scale' => 4, 'null' => FALSE,],
+      'iban_account'          => ['description' => 'Cuenta IBAN', 'type' => 'varchar', 'length' => 255, 'null' => FALSE,],
+      'bank_name'             => ['description' => 'Nombre del banco', 'type' => 'varchar', 'length' => 255, 'null' => FALSE,],
+      'account_owner_name'    => ['description' => 'Nombre del propietario de la cuenta', 'type' => 'varchar', 'length' => 255, 'null' => FALSE,],
+      'status'                => ['description' => 'Estado del retiro', 'type' => 'varchar', 'length' => 20, 'default' => 'process', 'null' => FALSE,],
+      'bank_transaction_id'   => ['description' => 'ID de transaccion bancaria', 'type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'created_at'            => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at'            => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+    ],
+    'primary key' => ['id'],
+    'indexes'     => [
+      'users_id'              => ['users_id'],
+      'processed_by_users_id' => ['processed_by_users_id'],
+    ],
+
+  ];
+
+  $schema['store_withdrawal_banks'] = [
+    'description' => 'Cuentas bancarias para retiros.',
+    'fields'      => [
+      'id'                     => ['type' => 'serial', 'not null' => TRUE],
+      'users_id'               => ['type' => 'int', 'not null' => TRUE, 'default' => 0,],
+      'name'                   => ['type' => 'varchar', 'length' => 255, 'null' => FALSE,],
+      'owner_name'             => ['type' => 'varchar', 'length' => 255, 'null' => FALSE,],
+      'owner_id'               => ['type' => 'varchar', 'length' => 255, 'null' => FALSE,],
+      'owner_id_picture_front' => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'owner_id_picture_back'  => ['type' => 'varchar', 'length' => 255, 'not null' => FALSE,],
+      'owner_phone'            => ['type' => 'varchar', 'length' => 255, 'null' => FALSE,],
+      'iban_account'           => ['type' => 'varchar', 'length' => 255, 'null' => FALSE,],
+      'status'                 => ['type' => 'varchar', 'length' => 20, 'default' => 'non-validated',],
+      'validated_at'           => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'created_at'             => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at'             => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+
+    ],
+
+    'primary key' => ['id'],
+  ];
+
+  $schema['store_withdrawal_orders'] = [
+    'description' => 'Relacion entre retiros y ordenes.',
+    'fields'      => [
+      'id'                  => ['type' => 'serial', 'not null' => TRUE],
+      'store_withdrawal_id' => ['type' => 'int', 'not null' => TRUE, 'default' => 0,],
+      'orders_id'           => ['type' => 'int', 'not null' => TRUE, 'default' => 0,],
+      'created_at'          => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at'          => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+
+    ],
+    'primary key' => ['id'],
+    'indexes'     => [
+      'store_withdrawal_id' => ['store_withdrawal_id'],
+      'orders_id'           => ['orders_id'],
+    ],
+  ];
+
+  $schema['stores'] = [
+
+    'description' => 'Tiendas registradas.',
+    'fields'      => [
+      'id'                  => ['type' => 'serial', 'not null' => TRUE],
+      'users_id'            => ['type' => 'int', 'not null' => TRUE, 'default' => 0,],
+      'name'                => ['type' => 'varchar', 'length' => 255, 'null' => FALSE,],
+      'phone'               => ['type' => 'varchar', 'length' => 255,],
+      'website'             => ['type' => 'varchar', 'length' => 255,],
+      'email'               => ['type' => 'varchar', 'length' => 255,],
+      'logo'                => ['type' => 'varchar', 'length' => 255,],
+      'parking_limit'       => ['type' => 'int', 'size' => 'big', 'default' => 0,],
+      'store_categories_id' => ['type' => 'int', 'size' => 'big',],
+      'description'         => ['type' => 'text', 'size' => 'big',],
+      'position_lng'        => ['type' => 'float',],
+      'position_lat'        => ['type' => 'float',],
+      'wallet_btc'          => ['type' => 'varchar', 'length' => 255,],
+      'wallet_ltc'          => ['type' => 'varchar', 'length' => 255,],
+      'wallet_bch'          => ['type' => 'varchar', 'length' => 255,],
+      'wallet_doge'         => ['type' => 'varchar', 'length' => 255,],
+      'created_at'          => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at'          => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+    ],
+
+    'primary key' => ['id'],
+  ];
+
+  $schema['user_cart'] = [
+    'description' => 'Carrito de usuario',
+    'fields'      => [
+      'user_id'    => ['type' => 'int', 'size' => 'big', 'not null' => TRUE],
+      'product_id' => ['type' => 'int', 'size' => 'big', 'not null' => TRUE],
+      'quantity'   => ['type' => 'int', 'not null' => TRUE],
+    ],
+    'primary key' => ['user_id', 'product_id'],
+    'indexes'     => [
+      'user_id'    => ['user_id'],
+      'product_id' => ['product_id'],
+    ],
+  ];
+
+  $schema['wallet_tables'] = [
+
+    'description' => 'Configuracion de wallets crypto',
+    'fields'      => [
+      'id'         => ['type' => 'serial', 'not null' => TRUE],
+      'stores_id'  => ['type' => 'int', 'size' => 'big',],
+      'currency'   => ['type' => 'varchar', 'length' => 255,],
+      'api_key'    => ['type' => 'varchar', 'length' => 255,],
+      'password'   => ['type' => 'varchar', 'length' => 255,],
+      'label'      => ['type' => 'varchar', 'length' => 255,],
+      'created_at' => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+      'updated_at' => ['type' => 'int', 'null' => FALSE, 'default' => 0,],
+    ],
+
+    'primary key' => ['id'],
+  ];
+
+  return $schema;
+}

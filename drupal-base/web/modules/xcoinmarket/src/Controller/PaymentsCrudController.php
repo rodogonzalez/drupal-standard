@@ -1,6 +1,6 @@
 <?php
 
-namespace Drupal\pagacrypto\Controller;
+namespace Drupal\xcoinmarket\Controller;
 
 use Drupal\Core\Controller\ControllerBase;
 use Drupal\Core\Database\Database;
@@ -23,8 +23,8 @@ class PaymentsCrudController extends ControllerBase {
 
     $rows = [];
     foreach ($results as $record) {
-      $edit = Link::fromTextAndUrl('Edit', Url::fromRoute('pagacrypto.edit', ['id' => $record->id]))->toString();
-      $delete = Link::fromTextAndUrl('Delete', Url::fromRoute('pagacrypto.delete', ['id' => $record->id]))->toString();
+      $edit = Link::fromTextAndUrl('Edit', Url::fromRoute('xcoinmarket.edit', ['id' => $record->id]))->toString();
+      $delete = Link::fromTextAndUrl('Delete', Url::fromRoute('xcoinmarket.delete', ['id' => $record->id]))->toString();
       $rows[] = [
         'id' => $record->id,
         'amount' => $record->amount,
@@ -47,7 +47,7 @@ class PaymentsCrudController extends ControllerBase {
     $build['add_link'] = [
       '#type' => 'link',
       '#title' => $this->t('Add Payment'),
-      '#url' => Url::fromRoute('pagacrypto.add'),
+      '#url' => Url::fromRoute('xcoinmarket.add'),
       '#attributes' => ['class' => ['button', 'button--primary']],
     ];
 

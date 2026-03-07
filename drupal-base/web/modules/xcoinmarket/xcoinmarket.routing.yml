@@ -1,48 +1,48 @@
-pagacrypto.order.pay:
+xcoinmarket.order.pay:
   path: '/order'
   defaults:
-    _form: '\Drupal\pagacrypto\Form\OrderPaymentForm'
+    _form: '\Drupal\xcoinmarket\Form\OrderPaymentForm'
     _title: 'Orden de Deposito'
   requirements:
     _permission: 'access content'
 
-pagacrypto.settings:
-  path: '/admin/config/pagacrypto/settings'
+xcoinmarket.settings:
+  path: '/admin/config/xcoinmarket/settings'
   defaults:
-    _form: '\Drupal\pagacrypto\Form\SettingsForm'
-    _title: 'Configuración de PagaCrypto'
+    _form: '\Drupal\xcoinmarket\Form\SettingsForm'
+    _title: 'Configuración de xcoinmarket'
   requirements:
     _permission: 'administer site configuration'
 
 
-pagacrypto.list:
+xcoinmarket.list:
   path: '/admin/payments'
   defaults:
-    _controller: '\Drupal\pagacrypto\Controller\PaymentsCrudController::list'
+    _controller: '\Drupal\xcoinmarket\Controller\PaymentsCrudController::list'
     _title: 'Payments List'
   requirements:
     _permission: 'access content'
 
-pagacrypto.add:
+xcoinmarket.add:
   path: '/admin/payments/add'
   defaults:
-    _form: '\Drupal\pagacrypto\Form\PaymentsForm'
+    _form: '\Drupal\xcoinmarket\Form\PaymentsForm'
     _title: 'Add Payment'
   requirements:
     _permission: 'access content'
 
-pagacrypto.edit:
+xcoinmarket.edit:
   path: '/admin/payments/{id}/edit'
   defaults:
-    _form: '\Drupal\pagacrypto\Form\PaymentsForm'
+    _form: '\Drupal\xcoinmarket\Form\PaymentsForm'
     _title: 'Edit Payment'
   requirements:
     _permission: 'access content'
 
-pagacrypto.delete:
+xcoinmarket.delete:
   path: '/admin/payments/{id}/delete'
   defaults:
-    _form: '\Drupal\pagacrypto\Form\PaymentsDeleteForm'
+    _form: '\Drupal\xcoinmarket\Form\PaymentsDeleteForm'
     _title: 'Delete Payment'
   requirements:
     _permission: 'access content'

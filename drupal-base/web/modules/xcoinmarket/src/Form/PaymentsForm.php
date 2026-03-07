@@ -1,6 +1,6 @@
 <?php
 
-namespace Drupal\pagacrypto\Form;
+namespace Drupal\xcoinmarket\Form;
 
 use Drupal\Core\Form\FormBase;
 use Drupal\Core\Form\FormStateInterface;
@@ -70,6 +70,6 @@ class PaymentsForm extends FormBase {
       \Drupal::messenger()->addMessage('Payment saved.');
     }
 
-    $form_state->setRedirect('pagacrypto.list');
+    $form_state->setRedirect('xcoinmarket.list');
   }
 }

@@ -1,6 +1,6 @@
 <?php
 
-namespace Drupal\pagacrypto\Services;
+namespace Drupal\xcoinmarket\Services;
 
 use Exception;
 
@@ -30,7 +30,7 @@ class WalletObserver
 
         $curl = curl_init();
 
-        $BLOCKCHAIN_API_CHECK = \Drupal::config('pagacrypto.settings')->get('BLOCKCHAIN_API_CHECK');
+        $BLOCKCHAIN_API_CHECK = \Drupal::config('xcoinmarket.settings')->get('BLOCKCHAIN_API_CHECK');
 
 
         curl_setopt_array($curl, [
@@ -83,7 +83,7 @@ class WalletObserver
         curl_setopt($ch, CURLOPT_CUSTOMREQUEST, 'GET');
 
         $headers   = array();
-        $OKTOKEN_API_KEY = \Drupal::config('pagacrypto.settings')->get('OKTOKEN_API_KEY');
+        $OKTOKEN_API_KEY = \Drupal::config('xcoinmarket.settings')->get('OKTOKEN_API_KEY');
         $headers[] = 'Ok-Access-Key: ' . $OKTOKEN_API_KEY;
         curl_setopt($ch, CURLOPT_HTTPHEADER, $headers);
 
